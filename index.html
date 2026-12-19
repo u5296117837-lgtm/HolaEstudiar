@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Іспанські Слова — Інтерактивна Гра</title>
+
+    <!-- PWA налаштування -->
+    <meta name="theme-color" content="#f97316">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Hola Слова!">
+
+    <!-- Іконка додатку (SVG) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23f97316'/%3E%3Cstop offset='100%25' stop-color='%23ef4444'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='22' fill='url(%23g)'/%3E%3Ctext x='50' y='63' font-family='Arial,sans-serif' font-size='36' font-weight='900' fill='white' text-anchor='middle'%3E%C2%A1%C3%91!%3C/text%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23f97316'/%3E%3Cstop offset='100%25' stop-color='%23ef4444'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='22' fill='url(%23g)'/%3E%3Ctext x='50' y='63' font-family='Arial,sans-serif' font-size='36' font-weight='900' fill='white' text-anchor='middle'%3E%C2%A1%C3%91!%3C/text%3E%3C/svg%3E">
+
+    <script type='text/javascript' nonce='-XkGdAmlJH0b_of60wR4Wg' src='https://mail-attachment.googleusercontent.com/nNuzYjaYiIZWxnAAIp54XQXdSfL-6DOixoj5HNCqjDfgrdL-D-R_hMsotLX4FTgwecJwmQmtJIEnm5tJZVRmDsoFfE1JKbIb07TBLB2DY4VaS4CzaOYobwofy2LKD2o-6CUGeWdGBEa9KT_-iP-UhAO9yhFL3tEBgMyHYhDPRknBbnrBvRhUfnrH9kSBNK2p-FEB-Eam7AgJBchhX34alyu7i5gYZw92SD8_ZCXF-nSLMoM4Zl93IyfrBXWxQpQAWud33i6ZRCgI7zlHWbCKDZLRWSlexoet1PCTqNrzfSSaaqdjcOHGG0G5SqkHXzDSXB09yBrl_WDbxXMX-VCbiCF7RwdobIarVF1hBdS9rPBUInqJsjLjholN0aa1lJfHGnpYJppRG7XBhjjDyJfngbqrxEtI3XwKh_W_z35PJVhtI0VA6DroH9BN1zf1Zegu8orwudrI4B5U2dk6oz9TGQdruYGYS6pCCBQrUBDEtF1dEs_4cAbCKCSew4NKSU2S009TXn1jo4FdDxwTUlm7hjro1onPdkYrln-SfHOblEXCjyehJ3jyDe2QjCeYqmUMKUM3kbBbVeDH1OES_IEDxJOCaVjOzOFOgK7SQ5ILeI5zaDU-sderYrYT0_BrF-cQaygE9lvucSebCgwV0fR4xA2W5QoI5SXhcmJpa1T6IlRwuH-Dgt2FdfxTxijIyY2eJJWQwjTH84W4iDmD636jk-FZ1R0DZCXr645iTTo0MeaU8OiQXcdJNO1U25IOGqlScH8QYe7NbxKIeZaogisW1kDcKb0AqgXrwpRCLkyPk0JqJG-Ivwvd4_J3LGxsjMeXNqPWa5UMIM_nzAba08GfEbjuOe37lsbG5zWHXy6clHIbAhFs_bMEVN7kEfV6B2uyUloKs4uXbD4LZIIvadgZbIbD-rgK0OefLTvNBEWawfqZIVH5aofXLU_YYGuraIdRN8cNCr8KT2apX6Fgf-DZcsolr1LaX1k7xVZDnwIGpBNVenBKqNuynKbBKECWIhiVc508lC4unUfeldSNwp1kLHQhnHuCTa0aP6Q4Jvo2t9Ju1KJ3syIfjcl4mrfOg-EUiDZPVYBUMeXoDlH3wRDcNCpbOh-JCyh46R4yKGymaJFEMar4caqT_hYsglfQzkWKh8FcNi-KDzjx3oj2ldBbi0MFfy2poMgTpqCY2rfCL1Np9itlZO5wTW6QnzO_pSnjtmVhY9ZdMObJfhGFtd2k2kzGTAUKwVXae3qT3LnQkdWSersvSN9MOcFVLIJB2HObokPOwh07Puqn8pnGyJR75tApSm65EjiaQhw8RwRLNp3sB4BfDXtyX8zKSlRQO0LsBnhu5ICK7GSRnHXCZwvdFX5iyOrk5BtQBsiiV0Un3ZipftF-v1OfVyJ_vMg-wbkJ7De6LcUKrR-trn3uKigBn6Nb43xh3Ee2_ACi33jxCNHtA9mxDkr4_5GGsAVnv_vJye7yQ4tyhQe8wHCpGr0Ii1BiNlYnpkt4yc-ErRqmdQ28saDZS8yD8YWD0wWA3c39x8X63ZNjAtBYIwNuwg9VPnMOnCdx8_Jv-hGlATs7k6ApTEEHDCi5z7EBZlYn20v5nLkMm8j6gwMe5SbMQuaEa8UAFDhLGFD9sesGiH3gWdEGpv9TFYvBq9NxJcGdEl4XIKxD4IjEP0escbsSXwmHMlYgbWk7WXTpvpeH7BLiJc8q_XGxR797hrKyS2PC63RMa4SoyQ7tQN8quObjDNw7RyqvDEc6lq_pPTgUnwQ2XSz6sb3TYun6CqZPptPBR52-0fOtF__W4TNgO0EdkYlsAUF3V5kK1vg2sl98W0ljfgRLBAfMjw-qD88xJ2Cs63vpZF76ODiVTFLzdOQ6mwiVjC7S4ixru6nrMUc1hKP75Jkc0VONfXNfgtiD5k-q1ukE-uh_ADxR39ZvNr8yIqtINeWeIMsgX5wH9tYip-fVPIyjHveW9nn1fPKFSFXkJg6720jUaQhzW572AStKNlDQIyuI1896qXl0FvuWsPxQWoBLpHX0TACf5BGb5IoqRmsnM3vVQJjr3dHvDuN_ZVtjqcromOofkdCWlhOVO_ZmGDytcnZgWz6HqfJfIiIYPTYoZfEIQT2IYAcP1CgXKdAtZbM0jfm7-R-oaBUZFGKzNVdZL_I3rl8IL7NlegHWBoQ_uBW41K8Eu_6-7-7bBduIJA6ZHqkAmh2eQ13-f2e1_aTAxpMYue5z6h61bPxepEtdiVxPsQ'></script><script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body{font-family:'Nunito',sans-serif;background:linear-gradient(135deg,#fff7ed 0%,#ffedd5 50%,#fef2f2 100%);min-height:100vh;user-select:none;-webkit-tap-highlight-color:transparent}
+        .game-btn{transition:all .15s cubic-bezier(.4,0,.2,1);box-shadow:0 6px 0 rgba(0,0,0,.12),0 8px 15px rgba(0,0,0,.08)}
+        .game-btn:active:not(:disabled){transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.12),0 4px 8px rgba(0,0,0,.05)}
+        button[onclick="startGame()"],#builder-next-btn{background:linear-gradient(to right,#f97316,#ef4444)!important;color:#fff!important;border:none!important;opacity:1!important;visibility:visible!important;cursor:pointer!important}
+        #builder-check-btn{background:linear-gradient(to right,#14b8a6,#10b981)!important;color:#fff!important;border:none!important;opacity:1!important;visibility:visible!important;cursor:pointer!important}
+        button[onclick="advanceQuizNow()"]{background-color:#f97316!important;color:#fff!important;border:none!important;opacity:1!important;visibility:visible!important;cursor:pointer!important}
+        .card-item{transition:all .25s cubic-bezier(.4,0,.2,1)}
+        .card-item:hover:not(.matched):not(.disabled){transform:translateY(-2px)}
+        .card-item.selected{border-color:#f97316;background-color:#ffedd5;transform:scale(1.03);box-shadow:0 0 0 3px rgba(249,115,22,.3)}
+        .card-item.matched{border-color:#22c55e;background-color:#dcfce7;opacity:.65;transform:scale(.95);pointer-events:none}
+        .card-item.wrong{animation:shake .4s ease-in-out;border-color:#ef4444;background-color:#fee2e2}
+        @keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}50%{transform:translateX(6px)}75%{transform:translateX(-6px)}}
+        @keyframes popIn{0%{opacity:0;transform:scale(.85)}100%{opacity:1;transform:scale(1)}}
+        .animate-pop{animation:popIn .35s cubic-bezier(.34,1.56,.64,1) forwards}
+        @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+        .animate-float{animation:float 3s ease-in-out infinite}
+        ::-webkit-scrollbar{width:8px;height:6px}
+        ::-webkit-scrollbar-track{background:transparent}
+        ::-webkit-scrollbar-thumb{background:#fdba74;border-radius:10px}
+        body.dark{background:linear-gradient(135deg,#0f172a 0%,#1e293b 50%,#0f172a 100%);color:#f1f5f9}
+        body.dark header,body.dark main>section{background-color:rgba(30,41,59,.92)!important;border-color:#334155!important}
+        body.dark .text-slate-800{color:#f1f5f9!important}
+        body.dark .text-slate-700{color:#e2e8f0!important}
+        body.dark .text-slate-600{color:#cbd5e1!important}
+        body.dark .text-slate-500{color:#94a3b8!important}
+        body.dark .bg-white{background-color:#1e293b!important}
+        body.dark .bg-slate-100{background-color:#334155!important}
+        body.dark .border-slate-200{border-color:#475569!important}
+        body.dark .bg-orange-50,body.dark .bg-orange-50\/70{background-color:rgba(249,115,22,.14)!important}
+        body.dark .bg-emerald-50{background-color:rgba(16,185,129,.14)!important}
+        body.dark .bg-amber-50{background-color:rgba(245,158,11,.14)!important}
+        body.dark .bg-purple-50\/60,body.dark .bg-purple-50\/50{background-color:rgba(168,85,247,.14)!important}
+        body.dark .bg-pink-50\/50{background-color:rgba(236,72,153,.14)!important}
+        body.dark select,body.dark input{background-color:#0f172a!important;color:#f8fafc!important;border-color:#475569!important}
+        body.dark .card-item.selected{background-color:rgba(249,115,22,.25)!important}
+        body.dark .card-item.matched{background-color:rgba(34,197,94,.2)!important}
+        @keyframes shrinkWidth{from{width:100%}to{width:0%}}
+        .delay-bar-active{animation-name:shrinkWidth;animation-timing-function:linear;animation-fill-mode:forwards}
+    </style>
+</head>
+<body class="flex flex-col items-center justify-between text-slate-800 p-3 sm:p-6">
+
+    <!-- Верхня панель -->
+    <header class="w-full max-w-3xl flex flex-wrap items-center justify-between gap-3 mb-4 bg-white/80 backdrop-blur-md px-5 py-3 rounded-3xl shadow-sm border border-orange-100">
+        <div class="flex items-center gap-3 cursor-pointer" onclick="showScreen('menu')">
+            <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-orange-500 to-red-500 flex items-center justify-center text-white text-xl shadow-md">
+                <span class="font-black">¡Ñ!</span>
+            </div>
+            <div>
+                <h1 class="text-xl sm:text-2xl font-black text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-red-600 leading-tight">Hola Слова!</h1>
+                <p class="text-xs font-bold text-slate-500">Іспансько-українська гра</p>
+            </div>
+        </div>
+        <div class="flex items-center gap-2 sm:gap-2.5">
+            <div class="flex items-center gap-1.5 bg-amber-50 border border-amber-200 px-3 py-1.5 rounded-2xl" title="Серія правильних відповідей">
+                <i class="fa-solid fa-fire text-orange-500"></i>
+                <span id="header-streak" class="font-black text-amber-700 text-sm sm:text-base">0</span>
+            </div>
+            <div class="flex items-center gap-1.5 bg-emerald-50 border border-emerald-200 px-3 py-1.5 rounded-2xl" title="Загальні бали">
+                <i class="fa-solid fa-star text-yellow-500"></i>
+                <span id="header-score" class="font-black text-emerald-700 text-sm sm:text-base">0</span>
+            </div>
+            <button id="search-open-btn" onclick="showScreen('search')" title="Пошук по словнику" class="w-10 h-10 rounded-2xl bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600 transition"><i class="fa-solid fa-magnifying-glass"></i></button>
+            <button id="theme-toggle" onclick="toggleTheme()" title="Перемкнути тему" class="w-10 h-10 rounded-2xl bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600 transition"><i id="theme-icon" class="fa-solid fa-moon"></i></button>
+            <button id="sound-toggle" onclick="toggleSound()" title="Увімкнути/вимкнути звук" class="w-10 h-10 rounded-2xl bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600 transition"><i id="sound-icon" class="fa-solid fa-volume-high"></i></button>
+        </div>
+    </header>
+
+    <main class="w-full max-w-3xl flex-1 flex flex-col justify-center">
+        <!-- МЕНЮ -->
+        <section id="screen-menu" class="animate-pop bg-white/90 backdrop-blur-md rounded-[2rem] p-6 sm:p-8 shadow-xl border border-orange-100">
+            <div class="text-center mb-5">
+                <div class="inline-block text-4xl sm:text-5xl mb-2 animate-float">🇪🇸 🇺🇦</div>
+                <h2 class="text-2xl sm:text-3xl font-black text-slate-800 mb-2">Обери категорію та режим</h2>
+                <p class="text-slate-500 font-medium text-sm sm:text-base">Вивчай корисні іспанські слова легко, з озвученням вимови!</p>
+            </div>
+            <div class="mb-6 p-3.5 rounded-2xl bg-amber-50 border border-amber-200">
+                <div class="flex items-center justify-between text-xs font-extrabold mb-1.5">
+                    <span class="text-amber-700"><i class="fa-solid fa-bullseye mr-1"></i> Щоденна ціль</span>
+                    <span id="daily-goal-text" class="text-amber-800">0 / 200 слів</span>
+                </div>
+                <div class="w-full h-2.5 bg-white/80 rounded-full overflow-hidden">
+                    <div id="daily-goal-bar" class="h-full bg-gradient-to-r from-amber-400 to-orange-500 rounded-full transition-all duration-300" style="width:0%"></div>
+                </div>
+            </div>
+            <div class="mb-6">
+                <p class="text-xs font-extrabold uppercase tracking-wider text-slate-400 mb-3 text-center">1. Категорія слів</p>
+                <div id="category-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-3 max-h-[260px] overflow-y-auto pr-1 pb-1"></div>
+            </div>
+            <div class="mb-6">
+                <p class="text-xs font-extrabold uppercase tracking-wider text-slate-400 mb-3 text-center">2. Режим гри</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <button onclick="selectMode('quiz')" id="mode-btn-quiz" class="mode-btn p-3.5 rounded-2xl border-2 border-orange-500 bg-orange-50 text-left flex items-center gap-3 transition"><div class="w-10 h-10 rounded-xl bg-orange-500 text-white flex items-center justify-center text-base shrink-0"><i class="fa-solid fa-list-check"></i></div><div><div class="font-black text-slate-800 text-sm">Квіз (ES → UK)</div><div class="text-[11px] text-slate-500 font-semibold">Усі слова обраної категорії</div></div></button>
+                    <button onclick="selectMode('reverse')" id="mode-btn-reverse" class="mode-btn p-3.5 rounded-2xl border-2 border-slate-200 bg-white hover:border-orange-300 text-left flex items-center gap-3 transition"><div class="w-10 h-10 rounded-xl bg-amber-500 text-white flex items-center justify-center text-base shrink-0"><i class="fa-solid fa-right-left"></i></div><div><div class="font-black text-slate-800 text-sm">Зворотний (UK → ES)</div><div class="text-[11px] text-slate-500 font-semibold">Згадай іспанське слово</div></div></button>
+                    <button onclick="selectMode('listen')" id="mode-btn-listen" class="mode-btn p-3.5 rounded-2xl border-2 border-slate-200 bg-white hover:border-orange-300 text-left flex items-center gap-3 transition"><div class="w-10 h-10 rounded-xl bg-cyan-500 text-white flex items-center justify-center text-base shrink-0"><i class="fa-solid fa-headphones"></i></div><div><div class="font-black text-slate-800 text-sm">На слух (Аудіо)</div><div class="text-[11px] text-slate-500 font-semibold">Слово приховане — слухай</div></div></button>
+                    <button onclick="selectMode('match')" id="mode-btn-match" class="mode-btn p-3.5 rounded-2xl border-2 border-slate-200 bg-white hover:border-orange-300 text-left flex items-center gap-3 transition"><div class="w-10 h-10 rounded-xl bg-indigo-500 text-white flex items-center justify-center text-base shrink-0"><i class="fa-solid fa-clone"></i></div><div><div class="font-black text-slate-800 text-sm">З'єднай пари</div><div class="text-[11px] text-slate-500 font-semibold">По 8 пар у раунді</div></div></button>
+                    <button onclick="selectMode('builder')" id="mode-btn-builder" class="mode-btn p-3.5 rounded-2xl border-2 border-slate-200 bg-white hover:border-orange-300 text-left flex items-center gap-3 transition"><div class="w-10 h-10 rounded-xl bg-teal-500 text-white flex items-center justify-center text-base shrink-0"><i class="fa-solid fa-puzzle-piece"></i></div><div><div class="font-black text-slate-800 text-sm">Конструктор речень</div><div class="text-[11px] text-slate-500 font-semibold">До 100 фраз зі слів</div></div></button>
+                    <button onclick="selectMode('conj_quiz')" id="mode-btn-conj_quiz" class="mode-btn p-3.5 rounded-2xl border-2 border-slate-200 bg-white hover:border-orange-300 text-left flex items-center gap-3 transition"><div class="w-10 h-10 rounded-xl bg-violet-500 text-white flex items-center justify-center text-base shrink-0"><i class="fa-solid fa-bolt"></i></div><div><div class="font-black text-slate-800 text-sm">Тренажер дієслів</div><div class="text-[11px] text-slate-500 font-semibold">Тільки Presente (теперішній час)</div></div></button>
+                    <button onclick="selectMode('dialogues')" id="mode-btn-dialogues" class="mode-btn p-3.5 rounded-2xl border-2 border-slate-200 bg-white hover:border-orange-300 text-left flex items-center gap-3 transition"><div class="w-10 h-10 rounded-xl bg-emerald-500 text-white flex items-center justify-center text-base shrink-0"><i class="fa-solid fa-comments"></i></div><div><div class="font-black text-slate-800 text-sm">Діалоги</div><div class="text-[11px] text-slate-500 font-semibold">Довші життєві ситуації + аудіо</div></div></button>
+                    <button onclick="selectMode('conjugation')" id="mode-btn-conjugation" class="mode-btn p-3.5 rounded-2xl border-2 border-slate-200 bg-white hover:border-orange-300 text-left flex items-center gap-3 transition"><div class="w-10 h-10 rounded-xl bg-purple-500 text-white flex items-center justify-center text-base shrink-0"><i class="fa-solid fa-table"></i></div><div><div class="font-black text-slate-800 text-sm">Таблиці дієслів</div><div class="text-[11px] text-slate-500 font-semibold">Усі часи (A1-A2)</div></div></button>
+                    <button onclick="selectMode('pronouns')" id="mode-btn-pronouns" class="mode-btn p-3.5 rounded-2xl border-2 border-slate-200 bg-white hover:border-orange-300 text-left flex items-center gap-3 transition"><div class="w-10 h-10 rounded-xl bg-pink-500 text-white flex items-center justify-center text-base shrink-0"><i class="fa-solid fa-book-open"></i></div><div><div class="font-black text-slate-800 text-sm">Приклади займенників</div><div class="text-[11px] text-slate-500 font-semibold">Присвійні та зворотні займенники</div></div></button>
+                </div>
+            </div>
+            <button onclick="startGame()" style="background:linear-gradient(to right,#f97316,#ef4444)!important;color:#fff!important;border:none!important;opacity:1!important;visibility:visible!important" class="game-btn w-full py-4 rounded-2xl bg-gradient-to-r from-orange-500 to-red-500 text-white font-black text-lg sm:text-xl flex items-center justify-center gap-2 tracking-wide"><span>Почати гру</span><i class="fa-solid fa-play text-base"></i></button>
+        </section>
+
+        <!-- КВІЗ -->
+        <section id="screen-quiz" class="hidden animate-pop bg-white/95 rounded-[2rem] p-5 sm:p-8 shadow-xl border border-orange-100">
+            <div class="flex items-center justify-between gap-3 mb-4">
+                <button onclick="clearQuizTimer();showScreen('menu')" class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center shrink-0 transition"><i class="fa-solid fa-arrow-left"></i></button>
+                <div class="flex-1 h-3 bg-slate-100 rounded-full overflow-hidden"><div id="quiz-progress-bar" class="h-full bg-gradient-to-r from-orange-400 to-red-500 rounded-full transition-all duration-300" style="width:0%"></div></div>
+                <span id="quiz-counter" class="text-sm font-black text-slate-500 shrink-0">1/10</span>
+            </div>
+            <div class="text-center py-6 px-4 bg-orange-50/70 rounded-3xl border border-orange-100 mb-6 relative">
+                <button id="quiz-speak-btn" onclick="speakCurrentWord()" title="Послухати слово" class="absolute top-3 right-3 w-10 h-10 rounded-full bg-white hover:bg-orange-100 border border-orange-200 text-orange-500 flex items-center justify-center shadow-sm transition active:scale-95"><i class="fa-solid fa-volume-high"></i></button>
+                <div id="quiz-mode-badge" class="inline-block px-2.5 py-0.5 rounded-lg bg-orange-100 text-orange-700 font-black text-[11px] uppercase mb-2 hidden"></div>
+                <div id="quiz-word" class="text-2xl sm:text-4xl font-black text-slate-800 mb-1">La manzana</div>
+                <div id="quiz-transcription" class="text-sm sm:text-base font-bold text-orange-600/80">[ла манса́на]</div>
+            </div>
+            <div id="quiz-options" class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4"></div>
+            <div id="quiz-feedback" class="min-h-[28px] text-center font-extrabold text-sm sm:text-base mb-2"></div>
+            <div id="quiz-delay-wrap" class="hidden max-w-sm mx-auto mt-2 space-y-2.5">
+                <div class="w-full h-1.5 bg-slate-200 rounded-full overflow-hidden"><div id="quiz-delay-bar" class="h-full bg-orange-500 rounded-full"></div></div>
+                <button onclick="advanceQuizNow()" class="game-btn w-full py-2.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white font-black text-sm flex items-center justify-center gap-2"><span>Далі</span><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </section>
+
+        <!-- З'ЄДНАЙ ПАРИ -->
+        <section id="screen-match" class="hidden animate-pop bg-white/95 rounded-[2rem] p-5 sm:p-8 shadow-xl border border-orange-100">
+            <div class="flex items-center justify-between gap-3 mb-5">
+                <div class="flex items-center gap-3">
+                    <button onclick="showScreen('menu')" class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center shrink-0 transition"><i class="fa-solid fa-arrow-left"></i></button>
+                    <div><h3 class="font-black text-slate-800 text-lg leading-tight">З'єднай пари</h3><p class="text-xs font-bold text-slate-400">Обери іспанське слово та його переклад</p></div>
+                </div>
+                <span id="match-pairs-left" class="px-3 py-1 rounded-xl bg-indigo-50 text-indigo-600 font-black text-sm border border-indigo-100">0/8</span>
+            </div>
+            <div class="grid grid-cols-2 gap-3 sm:gap-4 max-h-[65vh] overflow-y-auto pr-1"><div id="match-col-es" class="space-y-2.5"></div><div id="match-col-uk" class="space-y-2.5"></div></div>
+        </section>
+
+        <!-- РЕЗУЛЬТАТИ -->
+        <section id="screen-result" class="hidden animate-pop bg-white/95 rounded-[2rem] p-6 sm:p-10 shadow-xl border border-orange-100 text-center">
+            <div id="result-emoji" class="text-6xl sm:text-7xl mb-3 animate-float">🏆</div>
+            <h2 id="result-title" class="text-2xl sm:text-3xl font-black text-slate-800 mb-1">¡Perfecto! Ідеально!</h2>
+            <p id="result-subtitle" class="text-slate-500 font-semibold text-sm sm:text-base mb-6">Ти справжній майстер іспанської мови!</p>
+            <div class="grid grid-cols-2 gap-4 max-w-sm mx-auto mb-8">
+                <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200"><div class="text-xs font-extrabold uppercase text-amber-600/80 mb-1">Бали</div><div id="result-score" class="text-2xl sm:text-3xl font-black text-amber-600">+100</div></div>
+                <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200"><div class="text-xs font-extrabold uppercase text-emerald-600/80 mb-1">Точність</div><div id="result-accuracy" class="text-2xl sm:text-3xl font-black text-emerald-600">100%</div></div>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-3 justify-center">
+                <button onclick="startGame()" style="background:linear-gradient(to right,#f97316,#ef4444)!important;color:#fff!important;border:none!important;opacity:1!important;visibility:visible!important" class="game-btn px-8 py-3.5 rounded-2xl bg-gradient-to-r from-orange-500 to-red-500 text-white font-black text-base flex items-center justify-center gap-2"><i class="fa-solid fa-rotate-right"></i><span>Грати ще раз</span></button>
+                <button onclick="showScreen('menu')" class="game-btn px-8 py-3.5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-black text-base flex items-center justify-center gap-2"><i class="fa-solid fa-house"></i><span>До меню</span></button>
+            </div>
+        </section>
+
+        <!-- ДІАЛОГИ -->
+        <section id="screen-dialogues" class="hidden animate-pop bg-white/95 rounded-[2rem] p-5 sm:p-8 shadow-xl border border-orange-100">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+                <div class="flex items-center gap-3">
+                    <button onclick="stopDialoguePlayback();showScreen('menu')" class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center shrink-0 transition"><i class="fa-solid fa-arrow-left"></i></button>
+                    <div><h3 class="font-black text-slate-800 text-lg leading-tight">Діалоги (A1-A2)</h3><p class="text-xs font-bold text-slate-400">Натискай на динамік або слухай увесь діалог</p></div>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button id="play-all-dialogue-btn" onclick="playEntireDialogue()" class="px-3.5 py-2 rounded-xl bg-orange-50 hover:bg-orange-100 text-orange-700 border border-orange-200 font-extrabold text-xs flex items-center gap-1.5 transition"><i class="fa-solid fa-play"></i><span>Слухати все</span></button>
+                    <button id="toggle-tr-btn" onclick="toggleDialogueTranslation()" class="px-3.5 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 font-extrabold text-xs flex items-center gap-1.5 transition"><i class="fa-solid fa-eye"></i><span>Переклад: Увімк</span></button>
+                </div>
+            </div>
+            <div id="dialogue-tabs" class="flex gap-2 overflow-x-auto pb-2 mb-5"></div>
+            <div class="mb-4 flex items-center gap-2">
+                <label for="dialogue-item-select" class="text-xs font-extrabold uppercase text-slate-400 shrink-0">Діалог:</label>
+                <select id="dialogue-item-select" onchange="selectDialogueIndex(this.value)" class="flex-1 px-3 py-2 rounded-xl border-2 border-emerald-200 bg-emerald-50/50 text-slate-800 font-extrabold text-sm focus:outline-none focus:border-emerald-500"></select>
+            </div>
+            <div id="dialogue-messages" class="space-y-3 max-h-[52vh] overflow-y-auto pr-1"></div>
+        </section>
+
+        <!-- ДІЄВІДМІНЮВАННЯ -->
+        <section id="screen-conjugation" class="hidden animate-pop bg-white/95 rounded-[2rem] p-5 sm:p-8 shadow-xl border border-orange-100">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+                <div class="flex items-center gap-3">
+                    <button onclick="showScreen('menu')" class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center shrink-0 transition"><i class="fa-solid fa-arrow-left"></i></button>
+                    <div><h3 class="font-black text-slate-800 text-lg leading-tight">Дієвідмінювання</h3><p class="text-xs font-bold text-slate-400">Обери дієслово та час</p></div>
+                </div>
+                <div class="flex items-center gap-2 w-full sm:w-auto">
+                    <select id="conj-verb-select" onchange="renderConjugation()" class="flex-1 sm:flex-initial px-3 py-2 rounded-xl border-2 border-purple-200 bg-purple-50/50 text-slate-800 font-extrabold text-sm focus:outline-none focus:border-purple-500"></select>
+                    <button onclick="speakSelectedVerb()" title="Послухати інфінітив" class="w-10 h-10 rounded-xl bg-purple-100 hover:bg-purple-200 text-purple-600 flex items-center justify-center shrink-0 transition active:scale-95"><i class="fa-solid fa-volume-high"></i></button>
+                </div>
+            </div>
+            <div id="conj-tense-tabs" class="flex gap-2 overflow-x-auto pb-2 mb-4"></div>
+            <div id="conj-table" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+        </section>
+
+        <!-- ЗАЙМЕННИКИ -->
+        <section id="screen-pronouns" class="hidden animate-pop bg-white/95 rounded-[2rem] p-5 sm:p-8 shadow-xl border border-orange-100">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+                <div class="flex items-center gap-3">
+                    <button onclick="showScreen('menu')" class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center shrink-0 transition"><i class="fa-solid fa-arrow-left"></i></button>
+                    <div><h3 class="font-black text-slate-800 text-lg leading-tight">Приклади займенників</h3><p class="text-xs font-bold text-slate-400">Присвійні та зворотні займенники в реченнях</p></div>
+                </div>
+            </div>
+            <div id="pronouns-tabs" class="flex gap-2 overflow-x-auto pb-2 mb-5"></div>
+            <div id="pronouns-examples-list" class="space-y-3 max-h-[58vh] overflow-y-auto pr-1"></div>
+        </section>
+
+        <!-- КОНСТРУКТОР РЕЧЕНЬ -->
+        <section id="screen-builder" class="hidden animate-pop bg-white/95 rounded-[2rem] p-5 sm:p-8 shadow-xl border border-orange-100">
+            <div class="flex items-center justify-between gap-3 mb-4">
+                <button onclick="showScreen('menu')" class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center shrink-0 transition"><i class="fa-solid fa-arrow-left"></i></button>
+                <div class="flex-1 h-3 bg-slate-100 rounded-full overflow-hidden"><div id="builder-progress-bar" class="h-full bg-gradient-to-r from-teal-400 to-emerald-500 rounded-full transition-all duration-300" style="width:0%"></div></div>
+                <span id="builder-counter" class="text-sm font-black text-slate-500 shrink-0">1/100</span>
+            </div>
+            <div class="text-center py-5 px-4 bg-teal-50/70 rounded-3xl border border-teal-100 mb-5">
+                <p class="text-xs font-extrabold uppercase text-teal-600 mb-1">Склади переклад іспанською</p>
+                <div id="builder-prompt" class="text-xl sm:text-2xl font-black text-slate-800"></div>
+            </div>
+            <div id="builder-answer" class="min-h-[64px] p-3 mb-4 rounded-2xl border-2 border-dashed border-teal-300 bg-white flex flex-wrap gap-2 items-center justify-center"></div>
+            <div id="builder-bank" class="flex flex-wrap gap-2 justify-center mb-5"></div>
+            <div id="builder-feedback" class="min-h-[28px] text-center font-extrabold text-sm sm:text-base mb-3"></div>
+            <div class="flex gap-3">
+                <button onclick="resetBuilderCurrent()" class="game-btn px-5 py-3 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-black text-sm"><i class="fa-solid fa-rotate-left"></i></button>
+                <button id="builder-check-btn" onclick="checkBuilderAnswer()" style="background:linear-gradient(to right,#14b8a6,#10b981)!important;color:#fff!important;border:none!important;opacity:1!important;visibility:visible!important" class="game-btn flex-1 py-3 rounded-2xl bg-gradient-to-r from-teal-500 to-emerald-500 text-white font-black text-base">Перевірити</button>
+                <button id="builder-next-btn" onclick="nextBuilderQuestion()" style="background:linear-gradient(to right,#f97316,#ef4444)!important;color:#fff!important;border:none!important;opacity:1!important;visibility:visible!important" class="hidden game-btn flex-1 py-3 rounded-2xl bg-gradient-to-r from-orange-500 to-red-500 text-white font-black text-base">Далі →</button>
+            </div>
+        </section>
+
+        <!-- ТРЕНАЖЕР ДІЄВІДМІНЮВАННЯ -->
+        <section id="screen-conj-quiz" class="hidden animate-pop bg-white/95 rounded-[2rem] p-5 sm:p-8 shadow-xl border border-orange-100">
+            <div class="flex items-center justify-between gap-3 mb-4">
+                <button onclick="showScreen('menu')" class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center shrink-0 transition"><i class="fa-solid fa-arrow-left"></i></button>
+                <div class="flex-1 h-3 bg-slate-100 rounded-full overflow-hidden"><div id="cq-progress-bar" class="h-full bg-gradient-to-r from-violet-400 to-purple-600 rounded-full transition-all duration-300" style="width:0%"></div></div>
+                <span id="cq-counter" class="text-sm font-black text-slate-500 shrink-0">1/20</span>
+            </div>
+            <div class="text-center py-6 px-4 bg-purple-50/70 rounded-3xl border border-purple-100 mb-6">
+                <div id="cq-meta" class="inline-block px-3 py-1 rounded-xl bg-purple-100 text-purple-700 font-black text-xs uppercase mb-2"></div>
+                <div id="cq-verb" class="text-3xl sm:text-4xl font-black text-slate-800 mb-1"></div>
+                <div id="cq-meaning" class="text-sm font-bold text-slate-500"></div>
+            </div>
+            <div id="cq-options" class="grid grid-cols-2 gap-3 mb-4"></div>
+            <div id="cq-feedback" class="min-h-[28px] text-center font-extrabold text-sm sm:text-base"></div>
+        </section>
+
+        <!-- ПОШУК -->
+        <section id="screen-search" class="hidden animate-pop bg-white/95 rounded-[2rem] p-5 sm:p-8 shadow-xl border border-orange-100">
+            <div class="flex items-center gap-3 mb-4">
+                <button onclick="showScreen('menu')" class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center shrink-0 transition"><i class="fa-solid fa-arrow-left"></i></button>
+                <div class="flex-1 relative">
+                    <input id="dict-search-input" type="text" oninput="runDictionarySearch()" placeholder="Пошук іспанською або українською..." class="w-full pl-10 pr-4 py-2.5 rounded-2xl border-2 border-orange-200 bg-white text-slate-800 font-bold text-sm focus:outline-none focus:border-orange-500">
+                    <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                </div>
+            </div>
+            <div id="dict-search-results" class="space-y-2.5 max-h-[60vh] overflow-y-auto pr-1"></div>
+        </section>
+    </main>
+
+    <footer class="w-full max-w-3xl text-center mt-6 text-xs font-bold text-slate-400">
+        Порада: натискай на іконку динаміка, щоб почути живу іспанську вимову 🎧
+    </footer>
+
+    <script>
+        // Допоміжна функція для розпакування компактних масивів слів (зменшує розмір коду для Tilda!)
+        const W = arr => arr.map(([es, uk, tr, emoji]) => ({ es, uk, tr, emoji }));
+
+        const WORD_DATA = {
+            food: {
+                name: 'Їжа та напої', icon: '🍕', color: 'from-red-400 to-orange-500',
+                words: W([
+                    ['La manzana','Яблуко','ла манса́на','🍎'],['El pan','Хліб','ель пан','🍞'],['El agua','Вода','ель а́гуа','💧'],['El café','Кава','ель кафе́','☕'],
+                    ['El queso','Сир','ель ке́со','🧀'],['La naranja','Апельсин','ла нара́нха','🍊'],['El helado','Морозиво','ель ела́до','🍦'],['La leche','Молоко','ла ле́че','🥛'],
+                    ['El tomate','Помідор','ель тома́те','🍅'],['El pollo','Курка','ель по́йо','🍗'],['La carne','М’ясо','ла ка́рне','🥩'],['El pescado','Риба (страва)','ель песка́до','🐟'],
+                    ['El arroz','Рис','ель арро́с','🍚'],['La ensalada','Салат','ла енсала́да','🥗'],['El desayuno','Сніданок','ель десаю́но','🥞'],['La comida / El almuerzo','Обід','ла комі́да','🍲'],
+                    ['La cena','Вечеря','ла се́на','🍽️'],['La cerveza','Пиво','ла серве́са','🍺'],['El vino','Вино','ель ві́но','🍷'],['El azúcar','Цукор','ель асу́кар','🧂'],
+                    ['La sal','Сіль','ла саль','🧂'],['El huevo','Яйце','ель уе́во','🥚'],['La patata','Картопля','ла пата́та','🥔'],['La cebolla','Цибуля','ла себо́я','🧅'],
+                    ['El ajo','Часник','ель а́хо','🧄'],['La fruta','Фрукт','ла фру́та','🍓'],['El plátano','Банан','ель пла́тано','🍌'],['La fresa','Полуниця','ла фре́са','🍓'],
+                    ['El limón','Лимон','ель лімо́н','🍋'],['La sopa','Суп','ла со́па','🍜'],['El té','Чай','ель те','🍵'],['El zumo','Сік','ель су́мо','🧃'],
+                    ['La pera','Груша','ла пе́ра','🍐'],['La uva','Виноград','ла у́ва','🍇'],['La sandía','Кавун','ла санді́а','🍉'],['El melón','Диня','ель мело́н','🍈'],
+                    ['El melocotón','Персик','ель мелокото́н','🍑'],['La cereza','Вишня / Черешня','ла сере́са','🍒'],['La piña','Ананас','ла пі́нья','🍍'],['El mango','Манго','ель ма́нго','🥭'],
+                    ['El aguacate','Авокадо','ель агуака́те','🥑'],['El pepino','Огірок','ель пепі́но','🥒'],['La zanahoria','Морква','ла санао́рія','🥕'],['La lechuga','Листя салату','ла лечу́га','🥬'],
+                    ['El pimiento','Перець (овоч)','ель пім’є́нто','🫑'],['La berenjena','Баклажан','ла беренхе́на','🍆'],['El calabacín','Кабачок','ель калабасі́н','🥒'],['El brócoli','Броколі','ель бро́колі','🥦'],
+                    ['La coliflor','Цвітна капуста','ла коліфло́р','🥦'],['El champiñón','Печериця / Гриб','ель чампіньо́н','🍄'],['Las espinacas','Шпинат','лас еспіна́кас','🥬'],['El maíz','Кукурудза','ель маї́с','🌽'],
+                    ['Los guisantes','Горошок','лос гіса́нтес','🫛'],['Las judías','Квасоля','лас худі́ас','🫘'],['Las lentejas','Сочевиця','лас ленте́хас','🍲'],['Los garbanzos','Нут','лос гарба́нсос','🥣'],
+                    ['La pasta','Паста / Макарони','ла па́ста','🍝'],['La pizza','Піца','ла пі́ца','🍕'],['La hamburguesa','Гамбургер','ла амбурге́са','🍔'],['El bocadillo','Сендвіч / Бутерброд','ель бокаді́йо','🥖'],
+                    ['La tostada','Тост','ла тоста́да','🍞'],['La mantequilla','Вершкове масло','ла мантекі́я','🧈'],['El aceite de oliva','Оливкова олія','ель асе́йте де олі́ва','🫒'],['El vinagre','Оцет','ель віна́гре','🍾'],
+                    ['La pimienta','Чорний перець','ла пім’є́нта','🧂'],['La miel','Мед','ла м’є́ль','🍯'],['La mermelada','Джем / Варення','ла мермела́да','🍓'],['El yogur','Йогурт','ель йогу́р','🥣'],
+                    ['La galleta','Печиво','ла гайє́та','🍪'],['El chocolate','Шоколад','ель чокола́те','🍫'],['La tarta','Торт / Пиріг','ла та́рта','🎂'],['El jamón','Хамон / Шинка','ель хамо́н','🍖']
+                ])
+            },
+            travel: {
+                name: 'Подорожі та місто', icon: '✈️', color: 'from-sky-400 to-blue-500',
+                words: W([
+                    ['La playa','Пляж','ла пла́я','🏖️'],['El hotel','Готель','ель оте́ль','🏨'],['El aeropuerto','Аеропорт','ель аеропуе́рто','🛫'],['La maleta','Валіза','ла мале́та','🧳'],
+                    ['El mapa','Карта','ель ма́па','🗺️'],['El billete','Квиток','ель бійе́те','🎫'],['El tren','Потяг','ель трен','🚆'],['La ciudad','Місто','ла сьюда́д','🏙️'],
+                    ['El mar','Море','ель мар','🌊'],['El sol','Сонце','ель соль','☀️'],['La calle','Вулиця','ла ка́йе','🛣️'],['La estación','Станція / Вокзал','ла естасьйо́н','🚉'],
+                    ['El autobús','Автобус','ель аутобу́с','🚌'],['El coche','Автомобіль','ель ко́че','🚗'],['El pasaporte','Паспорт','ель пасапо́рте','🛂'],['La plaza','Площа','ла пла́са','⛲'],
+                    ['El museo','Музей','ель мусе́о','🏛️'],['El restaurante','Ресторан','ель рестаура́нте','🍴'],['El parque','Парк','ель па́рке','🌳'],['El puente','Міст','ель пуе́нте','🌉'],
+                    ['El río','Річка','ель рі́о','🏞️'],['La montaña','Гора','ла монта́нья','⛰️'],['El bosque','Ліс','ель бо́ске','🌲'],['El banco','Банк','ель ба́нко','🏦'],
+                    ['La farmacia','Аптека','ла фарма́сія','💊'],['El hospital','Лікарня','ель оспіта́ль','🏥'],['La tienda','Магазин','ла тьє́нда','🏪'],['El mercado','Ринок','ель мерка́до','🛍️'],
+                    ['El metro','Метро','ель ме́тро','🚇'],['El taxi','Таксі','ель та́ксі','🚕'],['El avión','Літак','ель ав’йо́н','✈️'],['El vuelo','Рейс / Політ','ель вуе́ло','🛫'],
+                    ['La puerta de embarque','Вихід на посадку','ла пуе́рта де емба́рке','🚪'],['El equipaje','Багаж','ель екіпа́хе','🧳'],['La aduana','Митниця','ла адуа́на','🛂'],['El puerto','Порт','ель пуе́рто','⚓'],
+                    ['El barco','Корабель / Човен','ель ба́рко','🚢'],['La bicicleta','Велосипед','ла бісікле́та','🚲'],['La moto','Мотоцикл','ла мо́то','🏍️'],['El tranvía','Трамвай','ель транві́а','🚊'],
+                    ['La parada','Зупинка','ла пара́да','🚏'],['El andén','Перон / Платформа','ель анде́н','🚉'],['La avenida','Проспект','ла авені́да','🛣️'],['El paseo','Бульвар / Прогулянка','ель пасе́о','🚶'],
+                    ['La esquina','Кут / Ріг вулиці','ла ескі́на','📐'],['El cruce','Перехрестя','ель кру́се','➕'],['El semáforo','Світлофор','ель сема́форо','🚦'],['La acera','Тротуар','ла асе́ра','🚶‍♂️'],
+                    ['La carretera','Шосе / Траса','ла каррете́ра','🛣️'],['La autopista','Автомагістраль','ла аутопі́ста','🚗'],['El aparcamiento','Парковка','ель апаркам’є́нто','🅿️'],['La gasolinera','Заправка','ла гасоліне́ра','⛽'],
+                    ['El centro','Центр міста','ель се́нтро','🏙️'],['El barrio','Район / Квартал','ель ба́рріо','🏘️'],['El pueblo','Село / Містечко','ель пуе́бло','🏡'],['La capital','Столиця','ла капіта́ль','🏛️'],
+                    ['El país','Країна','ель паї́с','🌍'],['La frontera','Кордон','ла фронте́ра','🚧'],['La embajada','Посольство','ла ембаха́да','🏛️'],['La comisaría','Відділок поліції','ла комісарі́а','👮'],
+                    ['Correos','Пошта','корре́ос','📮'],['La biblioteca','Бібліотека','ла бібліоте́ка','📚'],['El teatro','Театр','ель теа́тро','🎭'],['El cine','Кінотеатр','ель сі́не','🎬'],
+                    ['El estadio','Стадіон','ель еста́діо','🏟️'],['La iglesia','Церква','ла ігле́сія','⛪'],['La catedral','Собор','ла катедра́ль','⛪'],['El castillo','Замок','ель касті́йо','🏰'],
+                    ['El monumento','Пам’ятник','ель монуме́нто','🗽'],['La oficina de turismo','Туристичний інфоцентр','ла офісі́на де турі́смо','ℹ️']
+                ])
+            },
+            people: {
+                name: 'Люди та сім\'я', icon: '👨‍👩‍👧‍👦', color: 'from-rose-400 to-pink-500',
+                words: W([
+                    ['La familia','Сім\'я','ла фамі́лія','👨‍👩‍👧'],['La madre','Мати','ла ма́дре','👩'],['El padre','Батько','ель па́дре','👨'],['El hermano','Брат','ель ерма́но','👦'],
+                    ['La hermana','Сестра','ла ерма́на','👧'],['El hijo','Син','ель і́хо','🧒'],['La hija','Донька','ла і́ха','👧'],['El abuelo','Дідусь','ель абуе́ло','👴'],
+                    ['La abuela','Бабуся','ла абуе́ла','👵'],['El amigo','Друг','ель амі́го','🤝'],['El hombre','Чоловік','ель о́мбре','🧑'],['La mujer','Жінка','ла мухе́р','👩'],
+                    ['El niño','Хлопчик / Дитина','ель ні́ньо','👶'],['La gente','Люди','ла хе́нте','👥'],['El marido / El esposo','Чоловік (у шлюбі)','ель марі́до','💍'],['La mujer / La esposa','Дружина','ла еспо́са','👰'],
+                    ['El tío','Дядько','ель ті́о','👨'],['La tía','Тітка','ла ті́а','👩'],['El primo','Двоюрідний брат','ель прі́мо','🧑'],['La prima','Двоюрідна сестра','ла прі́ма','👩'],
+                    ['El sobrino','Племінник','ель собрі́но','👦'],['La sobrina','Племінниця','ла собрі́на','👧'],['El nieto','Онук','ель ньє́то','🧒'],['La nieta','Онука','ла ньє́та','👧'],
+                    ['El vecino','Сусід','ель весі́но','🏘️'],['El novio / La novia','Хлопець / Дівчина','ель но́вйо / ла но́в’я','💑']
+                ])
+            },
+            verbs: {
+                name: 'Дієслова (A1-A2) — 80+', icon: '🏃', color: 'from-orange-400 to-amber-500',
+                words: W([
+                    ['Ser / Estar','Бути / Знаходитись','сер / еста́р','✨'],['Tener','Мати','тене́р','🤲'],['Hacer','Робити','асе́р','🛠️'],['Ir','Йти / Їхати','ір','🚶'],
+                    ['Hablar','Говорити','абла́р','🗣️'],['Comer','Їсти','коме́р','😋'],['Beber','Пити','бебе́р','🥤'],['Vivir','Жити','віві́р','🏡'],
+                    ['Trabajar','Працювати','трабаха́р','💼'],['Estudiar','Вчитися','естудья́р','📖'],['Comprar','Купувати','компра́р','🛍️'],['Dormir','Спати','дормі́р','😴'],
+                    ['Querer','Хотіти / Любити','кере́р','❤️'],['Poder','Могти','поде́р','💪'],['Saber','Знати (факт)','сабе́р','🧠'],['Conocer','Знати (бути знайомим)','коносе́р','🤝'],
+                    ['Entender','Розуміти','ентенде́р','💡'],['Leer','Читати','лее́р','📖'],['Escribir','Писати','ескрібі́р','✍️'],['Escuchar','Слухати','ескуча́р','🎧'],
+                    ['Mirar','Дивитися','міра́р','👀'],['Ver','Бачити','вер','👁️'],['Caminar','Гуляти / Йти пішки','каміна́р','🚶'],['Correr','Бігати','корре́р','🏃'],
+                    ['Cocinar','Готувати','косіна́р','🍳'],['Pagar','Платити','пага́р','💳'],['Abrir','Відкривати','абрі́р','🔓'],['Cerrar','Закривати','серра́р','🔒'],
+                    ['Ayudar','Допомагати','аюда́р','🤝'],['Aprender','Вивчати','апренде́р','🎓'],['Vender','Продавати','венде́р','🏪'],['Buscar','Шукати','буска́р','🔍'],
+                    ['Encontrar','Знаходити','енконтра́р','🔎'],['Llamar','Дзвонити / Кликати','яма́р','📞'],['Llegar','Прибувати','єга́р','🏁'],['Salir','Виходити','салі́р','🚪'],
+                    ['Venir','Приходити','вені́р','👋'],['Volver','Повертатися','вольве́р','🔄'],['Dar','Давати','дар','🎁'],['Tomar','Брати / Приймати','тома́р','☕'],
+                    ['Poner','Класти / Ставити','поне́р','📥'],['Traer','Приносити','трае́р','📦'],['Llevar','Нести / Носити','єва́р','🎒'],['Decir','Казати','десі́р','🗣️'],
+                    ['Preguntar','Запитувати','прегунта́р','❓'],['Responder','Відповідати','респонде́р','💬'],['Pensar','Думати','пенса́р','💭'],['Creer','Вірити / Вважати','крее́р','🤔'],
+                    ['Necesitar','Потребувати','несесіта́р','❗'],['Usar','Використовувати','уса́р','🛠️'],['Empezar','Починати','емпеса́р','▶️'],['Terminar','Закінчувати','терміна́р','⏹️'],
+                    ['Esperar','Чекати / Сподіватися','еспера́р','⏳'],['Descansar','Відпочивати','десканса́р','🛋️'],['Viajar','Подорожувати','в’яха́р','✈️'],['Visitar','Відвідувати','вісіта́р','🏛️'],
+                    ['Bailar','Танцювати','байла́р','💃'],['Cantar','Співати','канта́р','🎤'],['Jugar','Грати','хуга́р','🎮'],['Nadar','Плавати','нада́р','🏊'],
+                    ['Lavar','Мити / Прати','лава́р','🧼'],['Limpiar','Прибирати','лімп’я́р','🧹'],['Preparar','Готувати / Підготувати','препара́р','📝'],['Olvidar','Забувати','ольвіда́р','🤷'],
+                    ['Recordar','Пам’ятати','рекорда́р','🧠'],['Explicar','Пояснювати','експліка́р','👩‍🏫'],['Repetir','Повторювати','репеті́р','🔁'],['Pedir','Просити / Замовляти','педі́р','🙏'],
+                    ['Seguir','Продовжувати / Слідувати','сегі́р','➡️'],['Sentir','Відчувати','сенті́р','💓'],['Oír','Чути','ої́р','👂'],['Subir','Підніматися','субі́р','⬆️'],
+                    ['Bajar','Спускатися','баха́р','⬇️'],['Entrar','Входити','ентра́р','🚪'],['Ganar','Вигравати / Заробляти','гана́р','🏆'],['Perder','Губити / Програвати','перде́р','❌'],
+                    ['Cambiar','Змінювати','камб’я́р','🔀'],['Conducir','Водити авто','кондусі́р','🚗'],['Traducir','Перекладати','традусі́р','🌐'],['Amar','Любити','ама́р','❤️']
+                ])
+            },
+            regular_verbs: {
+                name: 'Правильні дієслова (A1-A2)', icon: '✅', color: 'from-green-400 to-emerald-500',
+                words: W([
+                    ['Amar','Любити','ама́р','❤️'],['Ayudar','Допомагати','аюда́р','🤝'],['Bailar','Танцювати','байла́р','💃'],['Buscar','Шукати','буска́р','🔍'],
+                    ['Caminar','Гуляти / Йти пішки','каміна́р','🚶'],['Cantar','Співати','канта́р','🎤'],['Cocinar','Готувати їжу','косіна́р','🍳'],['Comprar','Купувати','компра́р','🛍️'],
+                    ['Descansar','Відпочивати','десканса́р','🛋️'],['Escuchar','Слухати','ескуча́р','🎧'],['Esperar','Чекати / Сподіватися','еспера́р','⏳'],['Estudiar','Вчитися','естудья́р','📚'],
+                    ['Hablar','Говорити','абла́р','🗣️'],['Lavar','Мити / Прати','лава́р','🧼'],['Limpiar','Прибирати / Чистити','лімп’я́р','🧹'],['Llamar','Дзвонити / Кликати','яма́р','📞'],
+                    ['Llegar','Прибувати / Приходити','єга́р','🏁'],['Llevar','Нести / Носити (одяг)','єва́р','🎒'],['Mirar','Дивитися','міра́р','👀'],['Necesitar','Потребувати','несесіта́р','❗'],
+                    ['Pagar','Платити','пага́р','💳'],['Pasar','Проходити / Проводити (час)','паса́р','⏱️'],['Preguntar','Запитувати','прегунта́р','❓'],['Preparar','Готувати / Підготувати','препара́р','📝'],
+                    ['Tomar','Брати / Приймати (їжу, напої)','тома́р','☕'],['Trabajar','Працювати','трабаха́р','💼'],['Usar','Використовувати','уса́р','🛠️'],['Viajar','Подорожувати','в’яха́р','✈️'],
+                    ['Visitar','Відвідувати','вісіта́р','🏛️'],['Aprender','Вчити / Вивчати','апренде́р','🧠'],['Beber','Пити','бебе́р','🥤'],['Comer','Їсти','коме́р','🍽️'],
+                    ['Comprender','Розуміти','компренде́р','💡'],['Correr','Бігати','корре́р','🏃'],['Creer','Вірити / Вважати','крее́р','🤔'],['Deber','Бути винним / Мати (повинен)','дебе́р','⚖️'],
+                    ['Leer','Читати','лее́р','📖'],['Responder','Відповідати','респонде́р','💬'],['Vender','Продавати','венде́р','🏪'],['Abrir','Відкривати','абрі́р','🔓'],
+                    ['Asistir','Бути присутнім / Відвідувати','асісті́р','🎟️'],['Compartir','Ділитися','компарті́р','🤲'],['Decidir','Вирішувати','десіді́р','🎯'],['Describir','Описувати','дескрібі́р','🎨'],
+                    ['Escribir','Писати','ескрібі́р','✍️'],['Recibir','Отримувати','ресібі́р','📩'],['Subir','Підніматися','субі́р','⬆️'],['Vivir','Жити','віві́р','🏡'],
+                    ['Aceptar','Приймати','асепта́р','✅'],['Acompañar','Супроводжувати','акомпанья́р','🚶'],['Alquilar','Орендувати','алькіла́р','🔑'],['Arreglar','Лагодити / Прибирати','аррегла́р','🔧'],
+                    ['Bajar','Спускатися','баха́р','⬇️'],['Besar','Цілувати','беса́р','😘'],['Cambiar','Змінювати','камб’я́р','🔀'],['Celebrar','Святкувати','селебра́р','🎉'],
+                    ['Cenar','Вечеряти','сена́р','🍽️'],['Charlar','Балакати / Спілкуватися','чарла́р','💬'],['Contestar','Відповідати','контеста́р','📩'],['Cortar','Різати','корта́р','✂️'],
+                    ['Cruzar','Перетинати','круса́р','🚶‍♂️'],['Desayunar','Снідати','десаюна́р','🥞'],['Dibujar','Малювати','дібуха́р','🎨'],['Disfrutar','Насолоджуватися','дісфрута́р','😍'],
+                    ['Entrar','Входити','ентра́р','🚪'],['Enviar','Надсилати','енв’я́р','📤'],['Explicar','Пояснювати','експліка́р','👩‍🏫'],['Firmar','Підписувати','фірма́р','✍️'],
+                    ['Funcionar','Працювати (про прилад)','фунсьйона́р','⚙️'],['Ganar','Вигравати / Заробляти','гана́р','🏆'],['Gastar','Витрачати','гаста́р','💸'],['Guardar','Зберігати','гуарда́р','💾'],
+                    ['Invitar','Запрошувати','інвіта́р','💌'],['Mandar','Надсилати / Наказувати','манда́р','📨'],['Nadar','Плавати','нада́р','🏊'],['Olvidar','Забувати','ольвіда́р','🤷'],
+                    ['Organizar','Організовувати','органіса́р','📅'],['Pintar','Фарбувати / Малювати','пінта́р','🖌️']
+                ])
+            },
+            irregular_verbs: {
+                name: 'Неправильні дієслова (A1-A2)', icon: '⚡', color: 'from-rose-400 to-red-500',
+                words: W([
+                    ['Ser','Бути (постійна ознака)','сер','🌟'],['Estar','Бути / Знаходитися (стан)','еста́р','📍'],['Ir','Йти / Їхати','ір','🚶'],['Tener','Мати','тене́р','🤲'],
+                    ['Hacer','Робити','асе́р','🛠️'],['Poder','Могти','поде́р','💪'],['Querer','Хотіти / Любити','кере́р','❤️'],['Saber','Знати (факт / вміти)','сабе́р','🧠'],
+                    ['Conocer','Знати (бути знайомим)','коносе́р','🤝'],['Decir','Казати / Говорити','десі́р','🗣️'],['Venir','Приходити / Приїжджати','вені́р','👋'],['Salir','Виходити / Відправлятися','салі́р','🚪'],
+                    ['Dar','Давати','дар','🎁'],['Ver','Бачити','вер','👁️'],['Poner','Класти / Ставити','поне́р','📥'],['Traer','Приносити','трае́р','📦'],
+                    ['Oír','Чути','ої́р','👂'],['Dormir','Спати','дормі́р','😴'],['Volver','Повертатися','вольве́р','🔄'],['Empezar','Починати','емпеса́р','▶️'],
+                    ['Entender','Розуміти','ентенде́р','💡'],['Pensar','Думати','пенса́р','💭'],['Cerrar','Закривати','серра́р','🔒'],['Pedir','Просити / Замовляти','педі́р','🙏'],
+                    ['Seguir','Слідувати / Продовжувати','сегі́р','➡️'],['Repetir','Повторювати','репеті́р','🔁'],['Sentir','Відчувати','сенті́р','💓'],['Encontrar','Знаходити / Зустрічати','енконтра́р','🔎'],
+                    ['Jugar','Грати (в ігри)','хуга́р','🎮'],['Costar','Коштувати','коста́р','💶'],['Doler','Боліти','доле́р','🤕'],['Llover','Йти (про дощ)','йове́р','🌧️'],
+                    ['Haber','Мати (допоміжне) / Hay (є)','абе́р','✨'],['Caer','Падати','кае́р','🍂'],['Conducir','Водити (авто)','кондусі́р','🚗'],['Traducir','Перекладати','традусі́р','🌐'],
+                    ['Acostar','Укладати спати','акоста́р','🛏️'],['Almorzar','Обідати','альморса́р','🍲'],['Caber','Вміщатися','кабе́р','📦'],['Calentar','Гріти / Підігрівати','калента́р','🔥'],
+                    ['Comenzar','Починати','коменса́р','▶️'],['Conseguir','Досягати / Діставати','консегі́р','🎯'],['Contar','Рахувати / Розповідати','конта́р','🔢'],['Convertir','Перетворювати','конверті́р','🔄'],
+                    ['Corregir','Виправляти','коррехі́р','✏️'],['Defender','Захищати','дефенде́р','🛡️'],['Despertar','Будити / Прокидатися','десперта́р','⏰'],['Devolver','Повертати (річ)','девольве́р','↩️'],
+                    ['Divertir','Розважати','діверті́р','🎉'],['Elegir','Обирати','елехі́р','✅'],['Encender','Вмикати / Запалювати','енсенде́р','💡'],['Freír','Смажити','фреї́р','🍳'],
+                    ['Medir','Вимірювати','меді́р','📏'],['Mentir','Брехати','менті́р','🤥'],['Morir','Помирати','морі́р','💀'],['Mostrar','Показувати','мостра́р','👉'],
+                    ['Mover','Рухати','мове́р','🔄'],['Nevar','Йти (про сніг)','нева́р','❄️'],['Perder','Губити / Програвати','перде́р','❌'],['Preferir','Віддавати перевагу','префері́р','⭐'],
+                    ['Probar','Куштувати / Приміряти','проба́р','👅'],['Recordar','Пам’ятати','рекорда́р','🧠'],['Reír','Сміятися','реї́р','😂'],['Servir','Слугувати / Подавати','серві́р','🍽️'],
+                    ['Sonreír','Посміхатися','сонреї́р','😊'],['Volar','Літати','вола́р','🕊️']
+                ])
+            },
+            conjugation_forms: { name: 'Дієвідмінювання (усі форми)', icon: '📊', color: 'from-purple-500 to-indigo-600', words: [] },
+            conjugation_presente: { name: 'Дієвідмінювання (тільки Presente)', icon: '⏱️', color: 'from-indigo-500 to-blue-600', words: [] },
+            adjectives: {
+                name: 'Прикметники (50 слів)', icon: '✨', color: 'from-violet-400 to-purple-500',
+                words: W([
+                    ['Bueno / Malo','Хороший / Поганий','буе́но / ма́ло','👍'],['Grande','Великий','гра́нде','🐘'],['Pequeño','Маленький','пеке́ньо','🐭'],['Nuevo','Новий','нуе́во','🆕'],
+                    ['Viejo','Старий','в’є́хо','🕰️'],['Bonito','Гарний','боні́то','🌸'],['Rápido','Швидкий','ра́підо','⚡'],['Lento','Повільний','ле́нто','🐌'],
+                    ['Caro','Дорогий','ка́ро','💎'],['Barato','Дешевий','бара́то','🏷️'],['Fácil','Легкий (простий)','фа́сіль','😌'],['Difícil','Складний','діфі́сіль','🤯'],
+                    ['Feliz','Щасливий','фелі́с','😁'],['Cansado','Втомлений','канса́до','😫'],['Triste','Сумний','трі́сте','😢'],['Contento','Задоволений','конте́нто','😊'],
+                    ['Caliente','Гарячий','кальє́нте','🔥'],['Frío','Холодний','фрі́о','❄️'],['Alto','Високий','а́льто','🦒'],['Bajo','Низький','ба́хо','⬇️'],
+                    ['Largo','Довгий','ла́рго','📏'],['Corto','Короткий','ко́рто','✂️'],['Joven','Молодий','хо́вен','🧒'],['Fuerte','Сильний','фуе́рте','💪'],
+                    ['Débil','Слабкий','де́біль','🪫'],['Limpio','Чистий','лі́мп’йо','✨'],['Sucio','Брудний','су́сьйо','🧹'],['Rico','Багатий / Смачний','рі́ко','🤑'],
+                    ['Pobre','Бідний','по́бре','🥺'],['Lleno','Повний','є́но','🌕'],['Vacío','Порожній','васі́о','🌑'],['Abierto','Відкритий','аб’є́рто','🔓'],
+                    ['Cerrado','Закритий','серра́до','🔒'],['Claro','Світлий / Зрозумілий','кла́ро','☀️'],['Oscuro','Темний','оску́ро','🌙'],['Duro','Твердий / Важкий','ду́ро','🪨'],
+                    ['Blando','М’який','бла́ндо','☁️'],['Dulce','Солодкий','ду́льсе','🍬'],['Salado','Солоний','сала́до','🧂'],['Picante','Гострий','піка́нте','🌶️'],
+                    ['Amable','Привітний / Люб’язний','ама́бле','😊'],['Simpático','Симпатичний / Приємний','сімпа́тіко','🤗'],['Inteligente','Розумний','інтеліхе́нте','🧠'],['Trabajador','Працьовитий','трабахадо́р','🐝'],
+                    ['Perezoso','Лінивий','пересо́со','🦥'],['Interesante','Цікавий','інтереса́нте','🤩'],['Aburrido','Нудний','абуррі́до','🥱'],['Importante','Важливий','імпорта́нте','❗'],
+                    ['Posible','Можливий','посі́бле','✅'],['Imposible','Неможливий','імпосі́бле','🚫']
+                ])
+            },
+            time: {
+                name: 'Час', icon: '⏰', color: 'from-cyan-400 to-sky-500',
+                words: W([
+                    ['Hoy','Сьогодні','ой','📅'],['Mañana','Завтра / Ранок','манья́на','🌅'],['Ayer','Вчора','айе́р','⏪'],['Ahora','Зараз','ао́ра','⏱️'],
+                    ['Siempre','Завжди','сьє́мпре','♾️'],['Nunca','Ніколи','ну́нка','🚫'],['La hora','Година / Час','ла о́ра','⌚'],['La semana','Тиждень','ла сема́на','📆'],
+                    ['El mes','Місяць','ель мес','🗓️'],['El año','Рік','ель а́ньо','🎉'],['La tarde','День / Вечір (пообіддя)','ла та́рде','🌇'],['La noche','Ніч / Вечір','ла но́че','🌙'],
+                    ['El minuto','Хвилина','ель міну́то','⏲️'],['Temprano','Рано','темпра́но','🐓'],['Tarde','Пізно','та́рде','🦉']
+                ])
+            },
+            weather: {
+                name: 'Погода', icon: '🌤️', color: 'from-sky-400 to-blue-500',
+                words: W([
+                    ['La lluvia','Дощ','ла ю́вія','🌧️'],['La nieve','Сніг','ла ньє́ве','❄️'],['El viento','Вітер','ель в’є́нто','💨'],['La nube','Хмара','ла ну́бе','☁️'],
+                    ['El calor','Спека','ель кало́р','🥵'],['El frío','Холод','ель фрі́о','🥶'],['El sol','Сонце','ель соль','☀️'],['La tormenta','Гроза / Буря','ла торме́нта','⛈️'],
+                    ['La niebla','Туман','ла ньє́бла','🌫️'],['El cielo','Небо','ель сьє́ло','🌤️']
+                ])
+            },
+            body_parts: {
+                name: 'Частини тіла', icon: '🧍', color: 'from-amber-400 to-rose-500',
+                words: W([
+                    ['La cabeza','Голова','ла кабе́са','🗣️'],['El pelo','Волосся','ель пе́ло','💇'],['La cara','Обличчя','ла ка́ра','😊'],['El ojo','Око','ель о́хо','👁️'],
+                    ['La nariz','Ніс','ла нарі́с','👃'],['La boca','Рот','ла бо́ка','👄'],['La oreja','Вухо','ла оре́ха','👂'],['El diente','Зуб','ель дьє́нте','🦷'],
+                    ['El cuello','Шия','ель куе́йо','🧣'],['El hombro','Плече','ель о́мбро','🤷'],['El brazo','Рука (вся)','ель бра́со','💪'],['La mano','Кисть / Долоня','ла ма́но','✋'],
+                    ['El dedo','Палець','ель де́до','☝️'],['El pecho','Груди','ель пе́чо','🫁'],['La espalda','Спина','ла еспа́льда','🔙'],['El estómago','Живіт / Шлунок','ель есто́маго','🫃'],
+                    ['La pierna','Нога (вся)','ла п’є́рна','🦵'],['La rodilla','Коліно','ла роді́я','🦵'],['El pie','Стопа / Нога','ель п’є','🦶'],['El corazón','Серце','ель корасо́н','❤️']
+                ])
+            },
+            nouns: {
+                name: 'Іменники (196 слів)', icon: '📦', color: 'from-teal-400 to-cyan-500',
+                words: W([
+                    ['La casa','Будинок / Дім','ла ка́са','🏠'],['El piso','Квартира / Поверх','ель пі́со','🏢'],['La habitación','Кімната','ла абітасьйо́н','🛏️'],['La cocina','Кухня','ла косі́на','🍳'],
+                    ['El baño','Ванна кімната / Туалет','ель ба́ньо','🛁'],['La mesa','Стіл','ла ме́са','🪑'],['La silla','Стілець','ла сі́я','🪑'],['La cama','Ліжко','ла ка́ма','🛏️'],
+                    ['La puerta','Двері','ла пуе́рта','🚪'],['La ventana','Вікно','ла вента́на','🪟'],['La llave','Ключ','ла я́ве','🔑'],['El libro','Книга','ель лі́бро','📚'],
+                    ['El cuaderno','Зошит','ель куаде́рно','📓'],['El bolígrafo','Ручка','ель болі́графо','🖊️'],['El papel','Папір','ель папе́ль','📄'],['La mochila','Рюкзак','ла мочі́ла','🎒'],
+                    ['El bolso','Сумка','ель бо́льсо','👜'],['La cartera','Гаманець','ла карте́ра','👛'],['El dinero','Гроші','ель діне́ро','💵'],['La tarjeta','Картка','ла тархе́та','💳'],
+                    ['El teléfono','Телефон','ель теле́фоно','📱'],['El ordenador','Комп’ютер','ель орденадо́р','💻'],['La pantalla','Екран','ла панта́я','🖥️'],['La música','Музика','ла му́сіка','🎵'],
+                    ['La película','Фільм','ла пелі́кула','🎬'],['La foto','Фотографія','ла фо́то','📷'],['El regalo','Подарунок','ель рега́ло','🎁'],['La ropa','Одяг','ла ро́па','👕'],
+                    ['La camisa','Сорочка','ла камі́са','👔'],['La camiseta','Футболка','ла камісе́та','👕'],['El pantalón','Штани','ель пантало́н','👖'],['Los zapatos','Взуття / Туфлі','лос сапа́тос','👟'],
+                    ['El abrigo','Пальто','ель абрі́го','🧥'],['El sombrero','Капелюх','ель сомбре́ро','🎩'],['Las gafas','Окуляри','лас га́фас','👓'],['El reloj','Годинник','ель рело́х','⌚'],
+                    ['El perro','Собака','ель пе́рро','🐶'],['El gato','Кіт','ель га́то','🐱'],['El árbol','Дерево','ель а́рболь','🌳'],['La flor','Квітка','ла флор','🌸'],
+                    ['El trabajo','Робота','ель траба́хо','💼'],['La escuela','Школа','ла ескуе́ла','🏫'],['La universidad','Університет','ла універсіда́д','🎓'],['La pregunta','Питання','ла прегу́нта','❓'],
+                    ['La respuesta','Відповідь','ла респуе́ста','💬'],['El problema','Проблема','ель пробле́ма','⚠️'],['El sofá','Диван','ель софа́','🛋️'],['El sillón','Крісло','ель сійо́н','🪑'],
+                    ['El armario','Шафа','ель арма́ріо','🚪'],['La estantería','Полиця / Стелаж','ла естантері́а','📚'],['El espejo','Дзеркало','ель еспе́хо','🪞'],['La lámpara','Лампа','ла ла́мпара','💡'],
+                    ['La alfombra','Килим','ла альфо́мбра','🧶'],['La cortina','Штора','ла корті́на','🪟'],['La almohada','Подушка','ла альмоа́да','🛏️'],['La manta','Ковдра / Плед','ла ма́нта','🛌'],
+                    ['La sábana','Простирадло','ла са́бана','🛏️'],['La toalla','Рушник','ла тоа́я','🧻'],['El jabón','Мило','ель хабо́н','🧼'],['El champú','Шампунь','ель чампу́','🧴'],
+                    ['El cepillo','Щітка','ель сепі́йо','🪥'],['El peine','Гребінець','ель пе́йне','🪮'],['La ducha','Душ','ла ду́ча','🚿'],['La nevera','Холодильник','ла неве́ра','❄️'],
+                    ['El horno','Духовка','ель о́рно','🔥'],['El microondas','Мікрохвильовка','ель мікроо́ндас','🍲'],['La lavadora','Пральна машина','ла лавадо́ра','🧺'],['La plancha','Праска','ла пла́нча','👕'],
+                    ['La aspiradora','Пилосос','ла аспірадо́ра','🧹'],['El plato','Тарілка','ель пла́то','🍽️'],['El vaso','Склянка','ель ва́со','🥛'],['La taza','Чашка','ла та́са','☕'],
+                    ['La cuchara','Ложка','ла куча́ра','🥄'],['El tenedor','Виделка','ель тенедо́р','🍴'],['El cuchillo','Ніж','ель кучі́йо','🔪'],['La servilleta','Серветка','ла сервіє́та','🧻'],
+                    ['La sartén','Сковорода','ла сарте́н','🍳'],['La olla','Каструля','ла о́я','🍲'],['La botella','Пляшка','ла боте́я','🍾'],['La bolsa','Пакет / Сумка','ла бо́льса','🛍️'],
+                    ['La caja','Коробка / Каса','ла ка́ха','📦'],['El teclado','Клавіатура','ель текла́до','⌨️'],['El ratón','Мишка','ель рато́н','🖱️'],['El cargador','Зарядка','ель каргадо́р','🔌'],
+                    ['Los auriculares','Навушники','лос аурікула́рес','🎧'],['La cámara','Камера','ла ка́мара','📷'],['La tele','Телевізор','ла те́ле','📺'],['La radio','Радіо','ла ра́діо','📻'],
+                    ['El periódico','Газета','ель перьо́діко','📰'],['La revista','Журнал','ла реві́ста','📖'],['El lápiz','Олівець','ель ла́піс','✏️'],['La goma','Гумка','ла го́ма','🧽'],
+                    ['La regla','Лінійка','ла ре́гла','📏'],['Las tijeras','Ножиці','лас тіхе́рас','✂️'],['El diccionario','Словник','ель діксьйона́ріо','📕'],['La clase','Урок / Клас','ла кла́се','🏫'],
+                    ['El profesor','Вчитель','ель професо́р','👨‍🏫'],['El alumno','Учень','ель алу́мно','🧑‍🎓'],['El examen','Іспит','ель екса́мен','📝'],['La nota','Оцінка / Нотатка','ла но́та','💯'],
+                    ['La oficina','Офіс','ла офісі́на','🏢'],['La empresa','Компанія','ла емпре́са','🏭'],['El jefe','Керівник / Бос','ель хе́фе','🧑‍💼'],['El compañero','Колега / Товариш','ель компаньє́ро','🤝'],
+                    ['El sueldo','Зарплата','ель суе́льдо','💰'],['La reunión','Зустріч / Нарада','ла реуньйо́н','👥'],['El médico','Лікар','ель ме́діко','🩺'],['La enfermera','Медсестра','ла енферме́ра','👩‍⚕️'],
+                    ['La medicina','Ліки / Медицина','ла медісі́на','💊'],['La receta','Рецепт','ла ресе́та','📋'],['La salud','Здоров’я','ла салу́д','❤️'],['La enfermedad','Хвороба','ла енфермеда́д','🤒'],
+                    ['El dolor','Біль','ель доло́р','🤕'],['La fiebre','Температура / Лихоманка','ла фьє́бре','🌡️'],['La tos','Кашель','ла тос','😷'],['La chaqueta','Куртка','ла чаке́та','🧥'],
+                    ['El jersey','Светр','ель херсе́й','🧶'],['La falda','Спідниця','ла фа́льда','👗'],['El vestido','Сукня','ель весті́до','👗'],['El traje','Костюм','ель тра́хе','🤵'],
+                    ['La corbata','Краватка','ла корба́та','👔'],['Los calcetines','Шкарпетки','лос кальсеті́нес','🧦'],['Las botas','Чоботи','лас бо́тас','👢'],['Las sandalias','Сандалі','лас санда́ліас','👡'],
+                    ['La bufanda','Шарф','ла буфа́нда','🧣'],['Los guantes','Рукавички','лос гуа́нтес','🧤'],['El cinturón','Ремінь','ель сінтуро́н','👖'],['El paraguas','Парасолька','ель пара́гуас','☂️'],
+                    ['La joya','Прикраса','ла хо́я','💎'],['El anillo','Каблучка','ель ані́йо','💍'],['El collar','Намисто','ель коя́р','📿'],['El caballo','Кінь','ель каба́йо','🐴'],
+                    ['La vaca','Корова','ла ва́ка','🐮'],['El cerdo','Свиня','ель се́рдо','🐷'],['La oveja','Вівця','ла ове́ха','🐑'],['El pájaro','Птах','ель па́харо','🐦'],
+                    ['El pez','Риба (жива)','ель пес','🐠'],['La mariposa','Метелик','ла маріпо́са','🦋'],['La abeja','Бджола','ла абе́ха','🐝'],['El león','Лев','ель лео́н','🦁'],
+                    ['El oso','Ведмідь','ель о́со','🐻'],['La luna','Місяць (на небі)','ла лу́на','🌙'],['La estrella','Зірка','ла естре́я','⭐'],['La tierra','Земля','ла тьє́рра','🌍'],
+                    ['El fuego','Вогонь','ель фуе́го','🔥'],['El aire','Повітря','ель а́йре','💨'],['La piedra','Камінь','ла п’є́дра','🪨'],['La arena','Пісок','ла аре́на','🏖️'],
+                    ['La hierba','Трава','ла є́рба','🌿'],['La hoja','Листок','ла о́ха','🍃'],['El lago','Озеро','ель ла́го','🏞️'],['La isla','Острів','ла і́сла','🏝️'],
+                    ['El color','Колір','ель коло́р','🎨'],['La luz','Світло','ла лус','💡'],['La sombra','Тінь','ла со́мбра','👤'],['El sonido','Звук','ель соні́до','🔊'],
+                    ['El ruido','Шум','ель руї́до','📢'],['El silencio','Тиша','ель сіле́нсьйо','🤫'],['La voz','Голос','ла вос','🗣️'],['La palabra','Слово','ла пала́бра','🔤'],
+                    ['La frase','Фраза / Речення','ла фра́се','💬'],['El idioma','Мова','ель ідьйо́ма','🌐'],['La historia','Історія','ла істо́рія','📜'],['La carta','Лист / Меню','ла ка́рта','✉️'],
+                    ['El correo','Пошта / Емейл','ель корре́о','📧'],['El mensaje','Повідомлення','ель менса́хе','💬'],['El número','Номер / Число','ель ну́меро','🔢'],['La fecha','Дата','ла фе́ча','📅'],
+                    ['La vida','Життя','ла ві́да','🌱'],['La muerte','Смерть','ла муе́рте','⚰️'],['El amor','Кохання / Любов','ель амо́р','❤️'],['La paz','Мир','ла пас','🕊️'],
+                    ['La guerra','Війна','ла ге́рра','⚔️'],['La libertad','Свобода','ла ліберта́д','🗽'],['La verdad','Правда','ла верда́д','✔️'],['La mentira','Брехня','ла менті́ра','❌'],
+                    ['El miedo','Страх','ель м’є́до','😨'],['La alegría','Радість','ла алегрі́а','😄'],['La tristeza','Сум','ла трісте́са','😢'],['La sorpresa','Сюрприз','ла сорпре́са','😲'],
+                    ['El sueño','Сон / Мрія','ель суе́ньо','💭'],['La idea','Ідея','ла іде́а','💡'],['La suerte','Удача','ла суе́рте','🍀'],['El éxito','Успіх','ель е́ксіто','🏆'],
+                    ['La solución','Рішення','ла солусьйо́н','✅'],['La ayuda','Допомога','ла аю́да','🤝'],['El peligro','Небезпека','ель пелі́гро','⚠️'],['La seguridad','Безпека','ла сегуріда́д','🛡️'],
+                    ['La fiesta','Свято / Вечірка','ла ф’є́ста','🎉'],['El cumpleaños','День народження','ель кумплеа́ньос','🎂'],['Las vacaciones','Відпустка / Канікули','лас вакасьйо́нес','🏖️'],['El fin de semana','Вихідні','ель фін де сема́на','🥳'],
+                    ['El deporte','Спорт','ель депо́рте','⚽'],['El fútbol','Футбол','ель фу́тболь','⚽'],['El juego','Гра','ель хуе́го','🎮'],['La canción','Пісня','ла кансьйо́н','🎵']
+                ])
+            },
+            possessive_pronouns: {
+                name: 'Присвійні займенники', icon: '🔑', color: 'from-pink-400 to-rose-500',
+                words: W([
+                    ['Mi','Мій / Моя / Моє','мі','🙋'],['Mis','Мої','міс','🙋'],['Tu','Твій / Твоя / Твоє','ту','👉'],['Tus','Твої','тус','👉'],
+                    ['Su','Його / Її / Ваш (ввічл.) / Їхній','су','👤'],['Sus','Його / Її / Ваші / Їхні (мн.)','сус','👥'],
+                    ['Nuestro / Nuestra','Наш / Наша','нуе́стро / нуе́стра','👨‍👩‍👧'],['Nuestros / Nuestras','Наші','нуе́строс / нуе́страс','👨‍👩‍👧‍👦'],
+                    ['Vuestro / Vuestra','Ваш / Ваша (мн.)','вуе́стро / вуе́стра','🤝'],['Vuestros / Vuestras','Ваші (мн.)','вуе́строс / вуе́страс','🙌']
+                ])
+            },
+            reflexive_pronouns: {
+                name: 'Зворотні займенники', icon: '🪞', color: 'from-fuchsia-400 to-purple-500',
+                words: W([
+                    ['Me','Мене / собі (я — yo)','ме','🙋'],['Te','Тебе / собі (ти — tú)','те','👉'],
+                    ['Se','Себе / собі (він/вона/Ви/вони)','се','👤'],['Nos','Нас / собі (ми — nosotros)','нос','👨‍👩‍👧‍👦'],['Os','Вас / собі (ви мн. — vosotros)','ос','🤝']
+                ])
+            },
+            sentences: {
+                name: 'Речення (A1-A2) — 200+', icon: '💬', color: 'from-emerald-400 to-teal-500',
+                words: W([
+                    ['Me gusta la música española.','Мені подобається іспанська музика.','ме гу́ста ла му́сіка еспаньо́ла','🎸'],
+                    ['¿Cómo estás hoy?','Як ти сьогодні?','ко́мо еста́с ой','🙂'],
+                    ['Estoy muy bien, gracias.','Я дуже добре, дякую.','есто́й муй б’єн гра́сіас','😁'],
+                    ['Estoy un poco cansado.','Я трохи втомлений.','есто́й ун по́ко канса́до','😴'],
+                    ['¿Qué tal tu día?','Як твій день?','ке таль ту ді́а','☀️'],
+                    ['¿Cuántos años tienes?','Скільки тобі років?','куа́нтос а́ньос тьє́нес','🎂'],
+                    ['Tengo veinticinco años.','Мені двадцять п’ять років.','те́нго вейнтісі́нко а́ньос','🎉'],
+                    ['¿Dónde vives?','Де ти живеш?','до́нде ві́вес','🏠'],
+                    ['Vivo en Madrid.','Я живу в Мадриді.','ві́во ен мадрі́д','🇪🇸'],
+                    ['Vivo en un apartamento pequeño.','Я живу в маленькій квартирі.','ві́во ен ун апартаме́нто пеке́ньо','🏢'],
+                    ['¿Hablas inglés?','Ти говориш англійською?','а́блас інгле́с','🗣️'],
+                    ['Hablo un poco de español.','Я трохи говорю іспанською.','а́бло ун по́ко де еспаньо́ль','📚'],
+                    ['Estoy aprendiendo español.','Я вивчаю іспанську.','есто́й апрендьє́ндо еспаньо́ль','🎓'],
+                    ['¿Puedes repetir, por favor?','Можеш повторити, будь ласка?','пуе́дес репеті́р пор фаво́р','🔁'],
+                    ['¿Cómo se dice esto en español?','Як це сказати іспанською?','ко́мо се ді́се е́сто ен еспаньо́ль','❓'],
+                    ['¿Qué significa esta palabra?','Що означає це слово?','ке сігніфі́ка е́ста пала́бра','📖'],
+                    ['No sé.','Я не знаю.','но се','🤷'],
+                    ['Sí, claro.','Так, звісно.','сі кла́ро','👍'],
+                    ['No hay problema.','Немає проблем.','но ай пробле́ма','👌'],
+                    ['Muchas gracias por tu ayuda.','Дуже дякую за твою допомогу.','му́час гра́сіас пор ту аю́да','🙏'],
+                    ['De nada, con mucho gusto.','Нема за що, з радістю.','де на́да кон му́чо гу́сто','😊'],
+                    ['¿Qué hora es?','Котра година?','ке о́ра ес','⌚'],
+                    ['Es la una de la tarde.','Зараз перша година дня.','ес ла у́на де ла та́рде','🕐'],
+                    ['Son las tres y media.','Зараз пів на четверту.','сон лас трес і ме́дія','🕞'],
+                    ['¿A qué hora abren?','О котрій ви відкриваєтесь?','а ке о́ра а́брен','🔓'],
+                    ['¿A qué hora cierran?','О котрій ви закриваєтесь?','а ке о́ра сьє́рран','🔒'],
+                    ['Hoy es lunes.','Сьогодні понеділок.','ой ес лу́нес','📅'],
+                    ['Mañana es sábado.','Завтра субота.','манья́на ес са́бадо','🥳'],
+                    ['Nos vemos mañana.','Побачимось завтра.','нос ве́мос манья́на','👋'],
+                    ['Que tengas un buen día.','Гарного тобі дня.','ке те́нгас ун буе́н ді́а','🌟'],
+                    ['Buen fin de semana.','Гарних вихідних.','буе́н фін де сема́на','🎊'],
+                    ['¿En qué trabajas?','Ким ти працюєш?','ен ке траба́хас','💼'],
+                    ['Trabajo en una oficina.','Я працюю в офісі.','траба́хо ен у́на офісі́на','💻'],
+                    ['Soy estudiante.','Я студент.','сой естудья́нте','🎒'],
+                    ['Hoy tengo mucho trabajo.','Сьогодні у мене багато роботи.','ой те́нго му́чо траба́хо','📈'],
+                    ['Ahora estoy libre.','Зараз я вільний.','ао́ра есто́й лі́бре','🕊️'],
+                    ['¿Tienes tiempo hoy?','Ти маєш час сьогодні?','тьє́нес тьє́мпо ой','⏱️'],
+                    ['Voy al supermercado.','Я йду в супермаркет.','вой аль супермерка́до','🛒'],
+                    ['Necesito comprar pan y leche.','Мені треба купити хліб і молоко.','несесі́то компра́р пан і ле́че','🥛'],
+                    ['¿Cuánto cuesta esto?','Скільки це коштує?','куа́нто куе́ста е́сто','💶'],
+                    ['Es muy caro.','Це дуже дорого.','ес муй ка́ро','💸'],
+                    ['Es muy barato.','Це дуже дешево.','ес муй бара́то','🏷️'],
+                    ['¿Puedo pagar con tarjeta?','Можна оплатити карткою?','пуе́до пага́р кон тархе́та','💳'],
+                    ['Solo tengo efectivo.','У мене є лише готівка.','со́ло те́нго ефекті́во','💵'],
+                    ['Quiero comprar esta camiseta.','Я хочу купити цю футболку.','кьє́ро компра́р е́ста камісе́та','👕'],
+                    ['¿Tienes una talla más grande?','У вас є більший розмір?','тьє́нес у́на та́я мас гра́нде','📏'],
+                    ['Solo estoy mirando, gracias.','Я просто дивлюся, дякую.','со́ло есто́й міра́ндо гра́сіас','👀'],
+                    ['¿Una bolsa, por favor?','Пакет, будь ласка?','у́на бо́льса пор фаво́р','🛍️'],
+                    ['Tengo hambre.','Я голодний.','те́нго а́мбре','😋'],
+                    ['Tengo sed.','Я хочу пити.','те́нго сед','💧'],
+                    ['La comida está deliciosa.','Їжа дуже смачна.','ла комі́да еста́ делісьйо́са','🤤'],
+                    ['¿Me trae el menú, por favor?','Принесіть меню, будь ласка.','ме тра́е ель мену́ пор фаво́р','📋'],
+                    ['Quiero un vaso de agua.','Я хочу склянку води.','кьє́ро ун ва́со де а́гуа','🥤'],
+                    ['Sin azúcar, por favor.','Без цукру, будь ласка.','сін асу́кар пор фаво́р','🚫'],
+                    ['Soy vegetariano.','Я вегетаріанець.','сой вехетар’я́но','🥗'],
+                    ['¿Cuál es el plato del día?','Яка страва дня?','куа́ль ес ель пла́то дель ді́а','🍽️'],
+                    ['Una mesa para dos, por favor.','Столик на двох, будь ласка.','у́на ме́са па́ра дос пор фаво́р','🪑'],
+                    ['¿Dónde está el metro más cercano?','Де найближче метро?','до́нде еста́ ель ме́тро мас серка́но','🚇'],
+                    ['¿Cómo llego al centro?','Як мені дістатися центру?','ко́мо йе́го аль се́нтро','🏙️'],
+                    ['Gira a la izquierda.','Поверни ліворуч.','хі́ра а ла іскьє́рда','⬅️'],
+                    ['Gira a la derecha.','Поверни праворуч.','хі́ра а ла дере́ча','➡️'],
+                    ['Sigue todo recto.','Іди весь час прямо.','сі́ге то́до ре́кто','⬆️'],
+                    ['Está cerca de aquí.','Це близько звідси.','еста́ се́рка де акі́','📍'],
+                    ['Está lejos de aquí.','Це далеко звідси.','еста́ ле́хос де акі́','🗺️'],
+                    ['Voy a la playa.','Я йду на пляж.','вой а ла пла́я','🏖️'],
+                    ['Necesito un taxi.','Мені потрібне таксі.','несесі́то ун та́ксі','🚕'],
+                    ['Un billete de ida y vuelta.','Квиток туди і назад.','ун бійе́те де і́да і вуе́льта','🎫'],
+                    ['¿A qué hora sale el tren?','О котрій відправляється потяг?','а ке о́ра са́ле ель трен','🚆'],
+                    ['Tengo una reserva.','У мене є бронювання.','те́нго у́на ресе́рва','🛎️'],
+                    ['¿Cuál es la contraseña del Wi-Fi?','Який пароль від Wi-Fi?','куа́ль ес ла контрасе́нья дель вайфай','📶'],
+                    ['Me gusta viajar.','Мені подобається подорожувати.','ме гу́ста в’яха́р','✈️'],
+                    ['¿Qué tiempo hace hoy?','Яка сьогодні погода?','ке тьє́мпо а́се ой','🌤️'],
+                    ['Hoy hace mucho sol.','Сьогодні дуже сонячно.','ой а́се му́чо соль','☀️'],
+                    ['Hace mucho frío.','Дуже холодно.','а́се му́чо фрі́о','🥶'],
+                    ['Hace mucho calor.','Дуже спекотно.','а́се му́чо кало́р','🥵'],
+                    ['Está lloviendo.','Іде дощ.','еста́ йов’є́ндо','🌧️'],
+                    ['Hace buen tiempo.','Гарна погода.','а́се буе́н тьє́мпо','🌈'],
+                    ['Me duele la cabeza.','У мене болить голова.','ме дуе́ле ла кабе́са','🤕'],
+                    ['Me siento mal.','Я погано почуваюся.','ме сьє́нто маль','🤒'],
+                    ['Necesito un médico.','Мені потрібен лікар.','несесі́то ун ме́діко','🩺'],
+                    ['¿Dónde hay una farmacia?','Де є аптека?','до́нде ай у́на фарма́сія','💊'],
+                    ['Tengo una cita hoy.','У мене сьогодні зустріч / запис.','те́нго у́на сі́та ой','🗓️'],
+                    ['Por la mañana tomo café.','Зранку я п’ю каву.','пор ла манья́на то́мо кафе́','☕'],
+                    ['Por la tarde voy al gimnasio.','Увечері я йду в спортзал.','пор ла та́рде вой аль хімна́сьйо','🏋️'],
+                    ['Por la noche veo la tele.','Вночі я дивлюсь телевізор.','пор ла но́че ве́о ла те́ле','📺'],
+                    ['Me levanto a las siete.','Я прокидаюся о сьомій.','ме лева́нто а лас сьє́те','⏰'],
+                    ['Me acuesto a las once.','Я лягаю спати об одинадцятій.','ме акуе́сто а лас о́нсе','🛏️'],
+                    ['Estoy en casa.','Я вдома.','есто́й ен ка́са','🏡'],
+                    ['Salgo de casa ahora.','Я зараз виходжу з дому.','са́льго де ка́са ао́ра','🚪'],
+                    ['Llego en diez minutos.','Я приїду за десять хвилин.','йе́го ен дьє́с міну́тос','🏃'],
+                    ['Voy a cocinar la cena.','Я збираюся готувати вечерю.','вой а косіна́р ла се́на','🍳'],
+                    ['Me gusta leer libros.','Мені подобається читати книги.','ме гу́ста лее́р лі́брос','📚'],
+                    ['¿Qué te gusta hacer?','Що тобі подобається робити?','ке те гу́ста асе́р','🎨'],
+                    ['Me encanta el cine.','Я обожнюю кіно.','ме енка́нта ель сі́не','🎬'],
+                    ['Tengo un perro y un gato.','У мене є собака і кіт.','те́нго ун пе́рро і ун га́то','🐾'],
+                    ['Esta es mi familia.','Це моя сім’я.','е́ста ес мі фамі́лія','👨‍👩‍👧‍👦'],
+                    ['Te extraño mucho.','Я дуже за тобою сумую.','те екстра́ньо му́чо','💭'],
+                    ['Te quiero.','Я тебе люблю.','те кьє́ро','❤️'],
+                    ['¡Feliz cumpleaños!','З днем народження!','фелі́с кумплеа́ньос','🎂'],
+                    ['¡Buena suerte!','Хай щастить!','буе́на суе́рте','🍀'],
+                    ['¡Cuídate mucho!','Бережи себе!','куї́дате му́чо','🤗'],
+                    ['Me gusta caminar por el parque.','Мені подобається гуляти парком.','ме гу́ста каміна́р пор ель па́рке','🌳'],
+                    ['¿Qué haces este fin de semana?','Що ти робиш цими вихідними?','ке а́сес е́сте фін де сема́на','🗓️'],
+                    ['Voy a visitar a mis padres.','Я збираюся відвідати батьків.','вой а вісіта́р а міс па́дрес','👨‍👩‍👧'],
+                    ['¿Tienes planes para hoy?','У тебе є плани на сьогодні?','тьє́нес пла́нес па́ра ой','📝'],
+                    ['Hoy voy a descansar en casa.','Сьогодні я відпочиватиму вдома.','ой вой а десканса́р ен ка́са','🛋️'],
+                    ['¿Te gusta cocinar?','Тобі подобається готувати?','те гу́ста косіна́р','🍳'],
+                    ['Sí, cocino todos los días.','Так, я готую щодня.','сі косі́но то́дос лос ді́ас','👨‍🍳'],
+                    ['La cocina española es deliciosa.','Іспанська кухня дуже смачна.','ла косі́на еспаньо́ла ес делісьйо́са','🥘'],
+                    ['Quiero aprender a bailar salsa.','Я хочу навчитися танцювати сальсу.','кьє́ро апрєнде́р а байла́р са́льса','💃'],
+                    ['Escucho música mientras trabajo.','Я слухаю музику, поки працюю.','еску́чо му́сіка м’є́нтрас траба́хо','🎧'],
+                    ['¿Qué tipo de música prefieres?','Який тип музики ти обираєш?','ке ті́по де му́сіка префьє́рес','🎵'],
+                    ['Prefiero el pop y el jazz.','Я віддаю перевагу попу та джазу.','префьє́ро ель поп і ель хас','🎷'],
+                    ['Ayer fui al cine con amigos.','Вчора я ходив у кіно з друзями.','айе́р фуї́ аль сі́не кон амі́гос','🎬'],
+                    ['La película fue muy interesante.','Фільм був дуже цікавим.','ла пелі́кула фуе́ муй інтереса́нте','🍿'],
+                    ['Mañana tengo que madrugar.','Завтра мені треба рано встати.','манья́на те́нго ке мадруга́р','⏰'],
+                    ['Necesito dormir ocho horas.','Мені потрібно спати вісім годин.','несесі́то дормі́р о́чо о́рас','😴'],
+                    ['Siempre desayuno tostadas con café.','Я завжди снідаю тостами з кавою.','сьє́мпре десаю́но тоста́дас кон кафе́','☕'],
+                    ['¿A qué hora cenas normalmente?','О котрій ти зазвичай вечеряєш?','а ке о́ра се́нас нормальме́нте','🍽️'],
+                    ['Ceno sobre las nueve de la noche.','Я вечеряю близько дев’ятої вечора.','се́но со́бре лас нуе́ве де ла но́че','🕘'],
+                    ['¿Puedes ayudarme con esto?','Ти можеш допомогти мені з цим?','пуе́дес аюда́рме кон е́сто','🤝'],
+                    ['Claro, ¿qué necesitas?','Звісно, що тобі потрібно?','кла́ро ке несесі́тас','💬'],
+                    ['No entiendo esta pregunta.','Я не розумію це питання.','но ентьє́ндо е́ста прегу́нта','❓'],
+                    ['¿Hablas más despacio, por favor?','Говори повільніше, будь ласка?','а́блас мас деспа́сьйо пор фаво́р','🐢'],
+                    ['Voy a estudiar español esta tarde.','Я буду вчити іспанську сьогодні ввечері.','вой а естудья́р еспаньо́ль е́ста та́рде','📖'],
+                    ['Mi palabra favorita es alegría.','Моє улюблене слово — радість.','мі пала́бра фаворі́та ес алегрі́а','😄'],
+                    ['¿Cuánto tiempo llevas en España?','Скільки часу ти вже в Іспанії?','куа́нто тьє́мпо є́вас ен еспа́нья','🇪🇸'],
+                    ['Llevo seis meses aquí.','Я тут уже шість місяців.','є́во сейс ме́сес акі́','📆'],
+                    ['Me encanta la cultura española.','Я обожнюю іспанську культуру.','ме енка́нта ла культу́ра еспаньо́ла','💃'],
+                    ['El verano en España es muy caluroso.','Літо в Іспанії дуже спекотне.','ель вера́но ен еспа́нья ес муй калуро́со','☀️'],
+                    ['En invierno prefiero la montaña.','Взимку я віддаю перевагу горам.','ен інв’є́рно префьє́ро ла монта́нья','⛰️'],
+                    ['¿Tienes frío o calor?','Тобі холодно чи спекотно?','тьє́нес фрі́о о кало́р','🌡️'],
+                    ['Cierra la ventana, por favor.','Зачини вікно, будь ласка.','сьє́рра ла вента́на пор фаво́р','🪟'],
+                    ['Abre la puerta, que hace calor.','Відчини двері, бо спекотно.','а́бре ла пуе́рта ке а́се кало́р','🚪'],
+                    ['Apaga la luz cuando salgas.','Вимкни світло, коли вийдеш.','апа́га ла лус куа́ндо са́льгас','💡'],
+                    ['Enciende el ordenador, por favor.','Увімкни комп’ютер, будь ласка.','енсьє́нде ель орденадо́р пор фаво́р','💻'],
+                    ['No tengo batería en el móvil.','У мене розрядився телефон.','но те́нго батері́а ен ель мо́віль','🪫'],
+                    ['¿Me prestas tu cargador?','Позичиш мені свою зарядку?','ме пре́стас ту каргадо́р','🔌'],
+                    ['Voy a enviar un correo electrónico.','Я збираюся надіслати електронного листа.','вой а енв’я́р ун корре́о електро́ніко','📧'],
+                    ['Te llamo en cinco minutos.','Я зателефоную тобі за п’ять хвилин.','те я́мо ен сі́нко міну́тос','📞'],
+                    ['¡Qué buena noticia!','Яка чудова новина!','ке буе́на ноті́сія','🎉'],
+                    ['Lo siento mucho, llego tarde.','Дуже вибачаюсь, я запізнююсь.','ло сьє́нто му́чо є́го та́рде','😅'],
+                    ['No pasa nada, te espero.','Нічого страшного, я тебе чекаю.','но па́са на́да те еспе́ро','⏳'],
+                    ['Hay mucho tráfico hoy.','Сьогодні багато заторів.','ай му́чо тра́фіко ой','🚗'],
+                    ['El autobús está lleno de gente.','Автобус повний людей.','ель аутобу́с еста́ є́но де хе́нте','🚌'],
+                    ['Prefiero ir andando al trabajo.','Я волію ходити на роботу пішки.','префьє́ро ір анда́ндо аль траба́хо','🚶'],
+                    ['Mi casa está cerca del río.','Мій дім знаходиться біля річки.','мі ка́са еста́ се́рка дель рі́о','🏞️'],
+                    ['¿Tienes llaves de repuesto?','У тебе є запасні ключі?','тьє́нес я́вес де репуе́сто','🔑'],
+                    ['He perdido mi cartera.','Я загубив свій гаманець.','е перді́до мі карте́ра','👛'],
+                    ['Voy al banco a sacar dinero.','Я йду в банк зняти гроші.','вой аль ба́нко а сака́р діне́ро','🏧'],
+                    ['¿Aceptan pagos con tarjeta?','Ви приймаєте оплату карткою?','асе́птан па́гос кон тархе́та','💳'],
+                    ['Quiero alquilar un apartamento.','Я хочу орендувати квартиру.','кьє́ро алькіла́р ун апартаме́нто','🏢'],
+                    ['El alquiler es un poco caro.','Оренда трохи дорога.','ель алькіле́р ес ун по́ко ка́ро','💸'],
+                    ['El piso tiene dos habitaciones.','У квартирі дві спальні.','ель пі́со тьє́не дос абітасьйо́нес','🛏️'],
+                    ['La cocina es muy luminosa.','Кухня дуже світла.','ла косі́на ес муй луміно́са','☀️'],
+                    ['Necesito limpiar mi habitación.','Мені треба прибрати в кімнаті.','несесі́то лімп’я́р мі абітасьйо́н','🧹'],
+                    ['Voy a poner la lavadora.','Я збираюся запустити пральну машину.','вой а поне́р ла лавадо́ра','🧺'],
+                    ['Hoy me toca hacer la compra.','Сьогодні моя черга робити покупки.','ой ме то́ка асе́р ла ко́мпра','🛒'],
+                    ['¿Qué necesitamos comprar?','Що нам потрібно купити?','ке несесіта́мос компра́р','📝'],
+                    ['Compra frutas y verduras frescas.','Купи свіжих фруктів і овочів.','ко́мпра фру́тас і верду́рас фре́скас','🍎'],
+                    ['No olvides comprar el pan.','Не забудь купити хліб.','но ольві́дес компра́р ель пан','🍞'],
+                    ['¡Que aproveche!','Смачного!','ке апровє́че','😋'],
+                    ['¡Salud!','Будьмо! / На здоров’я!','салу́д','🥂'],
+                    ['La cuenta, por favor.','Рахунок, будь ласка.','ла куе́нта пор фаво́р','🧾'],
+                    ['Todo estuvo increíble.','Все було неймовірно.','то́до есту́во інкреї́бле','🤩'],
+                    ['Volveremos pronto, seguro.','Ми скоро повернемося, точно.','вольвере́мос про́нто сегу́ро','🔄'],
+                    ['¿Tienes alergia a algún alimento?','У тебе є алергія на якусь їжу?','тьє́нес але́рхія а альгу́н аліме́нто','🤧'],
+                    ['No puedo comer marisco.','Я не можу їсти морепродукти.','но пуе́до коме́р марі́ско','🦐'],
+                    ['Me encanta el helado de chocolate.','Я обожнюю шоколадне морозиво.','ме енка́нта ель ела́до де чокола́те','🍦'],
+                    ['¿Quieres un trozo de tarta?','Хочеш шматочок торта?','кьє́рес ун тро́со де та́рта','🍰'],
+                    ['No gracias, estoy lleno.','Ні, дякую, я ситий.','но гра́сіас есто́й є́но','😌'],
+                    ['Voy a dar un paseo por la playa.','Я піду прогулятися пляжем.','вой а дар ун пасе́о пор ла пла́я','🏖️'],
+                    ['El agua del mar está templada.','Морська вода тепла.','ель а́гуа дель мар еста́ темпла́да','🌊'],
+                    ['No olvides el protector solar.','Не забудь сонцезахисний крем.','но ольві́дес ель протекто́р сола́р','🧴'],
+                    ['Me gusta hacer fotos en mis viajes.','Мені подобається робити фото в подорожах.','ме гу́ста асе́р фо́тос ен міс в’я́хес','📸'],
+                    ['¿Cuál es tu ciudad favorita?','Яке твоє улюблене місто?','куа́ль ес ту сьюда́д фаворі́та','🏙️'],
+                    ['Me gustaría visitar Sevilla.','Я б хотів відвідати Севілью.','ме густарі́а вісіта́р севі́я','🕌'],
+                    ['Ya he comprado los billetes.','Я вже купив квитки.','я е компра́до лос бійе́тес','🎫'],
+                    ['Mi vuelo sale mañana por la mañana.','Мій рейс завтра вранці.','мі вуе́ло са́ле манья́на пор ла манья́на','🛫'],
+                    ['Tengo que hacer la maleta.','Мені треба зібрати валізу.','те́нго ке асе́р ла мале́та','🧳'],
+                    ['¡Buen viaje!','Щасливої дороги!','буе́н в’я́хе','✈️'],
+                    ['Avísame cuando llegues.','Повідом мене, коли приїдеш.','аві́саме куа́ндо є́гес','📱'],
+                    ['Estoy muy orgulloso de ti.','Я дуже пишаюся тобою.','есто́й муй оргуйо́со де ті','🥹'],
+                    ['¡Enhorabuena por tu nuevo trabajo!','Вітаю з новою роботою!','енорабуе́на пор ту нуе́во траба́хо','🥳'],
+                    ['Todo va a salir bien.','Все буде добре.','то́до ва а салі́р б’єн','🌈'],
+                    ['No te preocupes por eso.','Не хвилюйся через це.','но те преоку́пес пор е́со','😌'],
+                    ['Tienes toda la razón.','Ти абсолютно правий.','тьє́нес то́да ла расо́н','💯'],
+                    ['Estoy de acuerdo contigo.','Я з тобою згоден.','есто́й де акуе́рдо конті́го','🤝'],
+                    ['Creo que es una gran idea.','Думаю, це чудова ідея.','кре́о ке ес у́на гран іде́а','💡'],
+                    ['Es muy importante aprender idiomas.','Дуже важливо вчити мови.','ес муй імпорта́нте апренде́р ідьйо́мас','🌍'],
+                    ['Cada día hablo un poco mejor.','З кожним днем я говорю трохи краще.','ка́да ді́а а́бло ун по́ко мехо́р','📈'],
+                    ['La práctica hace al maestro.','Практика робить майстра.','ла пра́ктіка а́се аль мае́стро','🏆'],
+                    ['Me siento muy feliz hoy.','Сьогодні я почуваюся дуже щасливим.','ме сьє́нто муй фелі́с ой','😁'],
+                    ['Gracias por estar siempre aquí.','Дякую, що ти завжди поруч.','гра́сіас пор еста́р сьє́мпре акі́','❤️'],
+                    ['Eres un gran amigo.','Ти чудовий друг.','е́рес ун гран амі́го','🤗'],
+                    ['Que descanses bien esta noche.','Гарного тобі відпочинку цієї ночі.','ке деска́нсес б’єн е́ста но́че','🌙'],
+                    ['Dulces sueños.','Солодких снів.','ду́льсес суе́ньос','💤'],
+                    ['¡Buenos días, alegría!','Доброго ранку, сонечко!','буе́нос ді́ас алегрі́а','🌅'],
+                    ['Hoy va a ser un gran día.','Сьогодні буде чудовий день.','ой ва а сер ун гран ді́а','✨'],
+                    ['¡Hasta muy pronto!','До дуже скорої зустрічі!','а́ста муй про́нто','👋'],
+                    ['Un abrazo fuerte.','Міцно обіймаю.','ун абра́со фуе́рте','🫂']
+                ])
+            },
+            numbers: {
+                name: 'Цифри (0–100)', icon: '🔢', color: 'from-blue-400 to-indigo-500',
+                words: W([
+                    ['Cero','0 — Нуль','се́ро','0️⃣'],['Uno','1 — Один','у́но','1️⃣'],['Dos','2 — Два','дос','2️⃣'],['Tres','3 — Три','трес','3️⃣'],
+                    ['Cuatro','4 — Чотири','куа́тро','4️⃣'],['Cinco','5 — П\'ять','сі́нко','5️⃣'],['Seis','6 — Шість','сейс','6️⃣'],['Siete','7 — Сім','сьє́те','7️⃣'],
+                    ['Ocho','8 — Вісім','о́чо','8️⃣'],['Nueve','9 — Дев\'ять','нуе́ве','9️⃣'],['Diez','10 — Десять','дьєс','🔟'],['Once','11 — Одинадцять','о́нсе','🔢'],
+                    ['Doce','12 — Дванадцять','до́се','🔢'],['Trece','13 — Тринадцять','тре́се','🔢'],['Catorce','14 — Чотирнадцять','като́рсе','🔢'],['Quince','15 — П\'ятнадцять','кі́нсе','🔢'],
+                    ['Dieciséis','16 — Шістнадцять','дьєсісе́йс','🔢'],['Diecisiete','17 — Сімнадцять','дьєсісьє́те','🔢'],['Dieciocho','18 — Вісімнадцять','дьєсіо́чо','🔢'],['Diecinueve','19 — Дев’ятнадцять','дьєсінуе́ве','🔢'],
+                    ['Veinte','20 — Двадцять','ве́йнте','🔢'],['Treinta','30 — Тридцять','тре́йнта','🔢'],['Cuarenta','40 — Сорок','куаре́нта','🔢'],['Cincuenta','50 — П\'ятдесят','сінкуе́нта','🔢'],
+                    ['Sesenta','60 — Шістдесят','сесе́нта','🔢'],['Setenta','70 — Сімдесят','сете́нта','🔢'],['Ochenta','80 — Вісімдесят','оче́нта','🔢'],['Noventa','90 — Дев\'яносто','нове́нта','🔢'],['Cien','100 — Сто','сьєн','💯']
+                ])
+            },
+            ordinal_numbers: {
+                name: 'Порядкові числівники', icon: '🥇', color: 'from-amber-400 to-yellow-500',
+                words: W([
+                    ['Primero / Primera','Перший / Перша','пріме́ро / пріме́ра','🥇'],['Segundo / Segunda','Другий / Друга','сегу́ндо / сегу́нда','🥈'],
+                    ['Tercero / Tercera','Третій / Третя','терсе́ро / терсе́ра','🥉'],['Cuarto / Cuarta','Четвертий / Четверта','куа́рто / куа́рта','4️⃣'],
+                    ['Quinto / Quinta','П\'ятий / П\'ята','кі́нто / кі́нта','5️⃣'],['Sexto / Sexta','Шостий / Шоста','се́ксто / се́кста','6️⃣'],
+                    ['Séptimo / Séptima','Сьомий / Сьома','се́птімо / се́птіма','7️⃣'],['Octavo / Octava','Восьмий / Восьма','окта́во / окта́ва','8️⃣'],
+                    ['Noveno / Novena','Дев\'ятий / Дев\'ята','нове́но / нове́на','9️⃣'],['Décimo / Décima','Десятий / Десята','де́сімо / де́сіма','🔟']
+                ])
+            }
+        };
+
+        WORD_DATA.conjugation_forms.words.push(...W([
+            ['yo soy','я є (ser, presente)','йо сой','🌟'],['tú eres','ти є (ser, presente)','ту е́рес','🌟'],['él es','він є (ser, presente)','ель ес','🌟'],
+            ['yo fui','я був/пішов (ser/ir, indefinido)','йо фуї́','⏪'],['yo era','я був (ser, imperfecto)','йо е́ра','🔄'],['yo seré','я буду (ser, futuro)','йо сере́','🔮'],
+            ['yo estoy','я знаходжусь (estar, presente)','йо есто́й','📍'],['nosotros estamos','ми знаходимось (estar, presente)','носо́трос еста́мос','📍'],['yo estuve','я був (estar, indefinido)','йо есту́ве','⏪'],
+            ['él estaba','він був (estar, imperfecto)','ель еста́ба','🔄'],['tú estarás','ти будеш (estar, futuro)','ту естара́с','🔮'],['yo tengo','я маю (tener, presente)','йо те́нго','🤲'],
+            ['tú tienes','ти маєш (tener, presente)','ту тьє́нес','🤲'],['yo tuve','я мав (tener, indefinido)','йо ту́ве','⏪'],['yo tenía','я мав (tener, imperfecto)','йо тені́а','🔄'],
+            ['yo tendré','я матиму (tener, futuro)','йо тендре́','🔮'],['yo voy','я йду (ir, presente)','йо вой','🚶'],['vamos','ми йдемо / ходімо (ir, presente)','ва́мос','🚶'],
+            ['yo iba','я йшов (ir, imperfecto)','йо і́ба','🔄'],['yo iré','я піду (ir, futuro)','йо іре́','🔮'],['yo hago','я роблю (hacer, presente)','йо а́го','🛠️'],
+            ['él hace','він робить (hacer, presente)','ель а́се','🛠️'],['yo hice','я зробив (hacer, indefinido)','йо і́се','⏪'],['yo hacía','я робив (hacer, imperfecto)','йо асі́а','🔄'],
+            ['yo haré','я зроблю (hacer, futuro)','йо аре́','🔮'],['yo hablo','я говорю (hablar, presente)','йо а́бло','🗣️'],['tú hablas','ти говориш (hablar, presente)','ту а́блас','🗣️'],
+            ['yo hablé','я поговорив (hablar, indefinido)','йо абле́','⏪'],['yo hablaba','я говорив (hablar, imperfecto)','йо абла́ба','🔄'],['yo hablaré','я говоритиму (hablar, futuro)','йо абларе́','🔮'],
+            ['yo como','я їм (comer, presente)','йо ко́мо','🍽️'],['nosotros comemos','ми їмо (comer, presente)','носо́трос коме́мос','🍽️'],['yo comí','я поїв (comer, indefinido)','йо комі́','⏪'],
+            ['yo comía','я їв (comer, imperfecto)','йо комі́а','🔄'],['yo comeré','я буду їсти (comer, futuro)','йо комере́','🔮'],['yo vivo','я живу (vivir, presente)','йо ві́во','🏡'],
+            ['ellos viven','вони живуть (vivir, presente)','е́йос ві́вен','🏡'],['yo viví','я прожив (vivir, indefinido)','йо віві́','⏪'],['yo vivía','я жив (vivir, imperfecto)','йо віві́а','🔄'],
+            ['yo viviré','я житиму (vivir, futuro)','йо вівіре́','🔮'],['yo puedo','я можу (poder, presente)','йо пуе́до','💪'],['yo pude','я зміг (poder, indefinido)','йо пу́де','⏪'],
+            ['yo quiero','я хочу (querer, presente)','йо кьє́ро','❤️'],['yo quise','я захотів (querer, indefinido)','йо кі́се','⏪'],['yo podré','я зможу (poder, futuro)','йо подре́','🔮'],['yo querré','я захочу (querer, futuro)','йо керре́','🔮']
+        ]));
+
+        WORD_DATA.conjugation_presente.words.push(...W([
+            ['yo soy','я є (ser)','йо сой','🌟'],['tú eres','ти є (ser)','ту е́рес','🌟'],['él/ella es','він/вона є (ser)','ель/е́я ес','🌟'],['nosotros somos','ми є (ser)','носо́трос со́мос','🌟'],['ellos son','вони є (ser)','е́йос сон','🌟'],
+            ['yo estoy','я знаходжусь (estar)','йо есто́й','📍'],['tú estás','ти знаходишся (estar)','ту еста́с','📍'],['él/ella está','він/вона знаходиться (estar)','ель/е́я еста́','📍'],['nosotros estamos','ми знаходимось (estar)','носо́трос еста́мос','📍'],['ellos están','вони знаходяться (estar)','е́йос еста́н','📍'],
+            ['yo tengo','я маю (tener)','йо те́нго','🤲'],['tú tienes','ти маєш (tener)','ту тьє́нес','🤲'],['él/ella tiene','він/вона має (tener)','ель/е́я тьє́не','🤲'],['nosotros tenemos','ми маємо (tener)','носо́трос тене́мос','🤲'],['ellos tienen','вони мають (tener)','е́йос тьє́нен','🤲'],
+            ['yo voy','я йду / їду (ir)','йо вой','🚶'],['tú vas','ти йдеш / їдеш (ir)','ту вас','🚶'],['él/ella va','він/вона йде (ir)','ель/е́я ва','🚶'],['nosotros vamos','ми йдемо (ir)','носо́трос ва́мос','🚶'],['ellos van','вони йдуть (ir)','е́йос ван','🚶'],
+            ['yo hago','я роблю (hacer)','йо а́го','🛠️'],['tú haces','ти робиш (hacer)','ту а́сес','🛠️'],['él/ella hace','він/вона робить (hacer)','ель/е́я а́се','🛠️'],['nosotros hacemos','ми робимо (hacer)','носо́трос асе́мос','🛠️'],['ellos hacen','вони роблять (hacer)','е́йос а́сен','🛠️'],
+            ['yo hablo','я говорю (hablar)','йо а́бло','🗣️'],['tú hablas','ти говориш (hablar)','ту а́блас','🗣️'],['él/ella habla','він/вона говорить (hablar)','ель/е́я а́бла','🗣️'],['nosotros hablamos','ми говоримо (hablar)','носо́трос абла́мос','🗣️'],['ellos hablan','вони говорять (hablar)','е́йос а́блан','🗣️'],
+            ['yo como','я їм (comer)','йо ко́мо','🍽️'],['tú comes','ти їси (comer)','ту ко́мес','🍽️'],['él/ella come','він/вона їсть (comer)','ель/е́я ко́ме','🍽️'],['nosotros comemos','ми їмо (comer)','носо́трос коме́мос','🍽️'],['ellos comen','вони їдять (comer)','е́йос ко́мен','🍽️'],
+            ['yo vivo','я живу (vivir)','йо ві́во','🏡'],['tú vives','ти живеш (vivir)','ту ві́вес','🏡'],['él/ella vive','він/вона живе (vivir)','ель/е́я ві́ве','🏡'],['nosotros vivimos','ми живемо (vivir)','носо́трос віві́мос','🏡'],['ellos viven','вони живуть (vivir)','е́йос ві́вен','🏡'],
+            ['yo puedo','я можу (poder)','йо пуе́до','💪'],['tú puedes','ти можеш (poder)','ту пуе́дес','💪'],['yo quiero','я хочу (querer)','йо кьє́ро','❤️'],['tú quieres','ти хочеш (querer)','ту кьє́рес','❤️'],['ellos quieren','вони хочуть (querer)','е́йос кьє́рен','❤️']
+        ]));
+
+        const DIALOGUE_CATEGORIES = [
+            { id: 'intro', title: 'Знайомство', icon: '👋', dialogues: [
+                { title: '1. Базове знайомство', lines: [
+                    ['A','Carlos','¡Hola! ¿Cómo estás?','Привіт! Як ти?','о́ла ко́мо еста́с'],
+                    ['B','Ana','¡Hola! Muy bien, gracias. ¿Y tú?','Привіт! Дуже добре, дякую. А ти?','о́ла муй б\'єн гра́сіас і ту'],
+                    ['A','Carlos','Bien también. ¿Cómo te llamas?','Теж добре. Як тебе звати?','б\'єн тамб\'єн ко́мо те я́мас'],
+                    ['B','Ana','Me llamo Ana. Soy de Ucrania.','Мене звати Ана. Я з України.','ме я́мо а́на сой де укра́нія'],
+                    ['A','Carlos','¡Mucho gusto, Ana! Yo soy Carlos. ¿Vives aquí?','Дуже приємно, Ано! Я Карлос. Ти живеш тут?','му́чо гу́сто а́на йо сой ка́рлос ві́вес акі́'],
+                    ['B','Ana','Sí, vivo cerca del centro desde hace un año.','Так, я живу біля центру вже рік.','сі ві́во се́рка дель се́нтро де́сде а́се ун а́ньо'],
+                    ['A','Carlos','¡Qué bien! ¿Te gusta la ciudad?','Як чудово! Тобі подобається місто?','ке б’єн те гу́ста ла сьюда́д'],
+                    ['B','Ana','¡Sí, me encanta! La gente es muy amable y hace buen tiempo.','Так, я в захваті! Люди дуже привітні і гарна погода.','сі ме енка́нта ла хе́нте ес муй ама́бле і а́се буе́н тьє́мпо']
+                ].map(([speaker,name,es,uk,tr])=>({speaker,name,es,uk,tr})) },
+                { title: '2. Звідки ти?', lines: [
+                    ['A','Lucía','¿De dónde eres?','Звідки ти?','де до́нде е́рес'],
+                    ['B','Taras','Soy de Kyiv, Ucrania.','Я з Києва, Україна.','сой де кі́єв укра́нія'],
+                    ['A','Lucía','¿Y dónde vives ahora?','А де ти живеш зараз?','і до́нде ві́вес ао́ра'],
+                    ['B','Taras','Ahora vivo en Madrid.','Зараз я живу в Мадриді.','ао́ра ві́во ен мадрі́д'],
+                    ['A','Lucía','¿Vives solo o con tu familia?','Ти живеш сам чи з сім’єю?','ві́вес со́ло о кон ту фамі́лія'],
+                    ['B','Taras','Vivo con mi esposa y mi perro.','Я живу з дружиною і собакою.','ві́во кон мі еспо́са і мі пе́рро']
+                ].map(([speaker,name,es,uk,tr])=>({speaker,name,es,uk,tr})) }
+            ]},
+            { id: 'cafe', title: 'У кафе', icon: '☕', dialogues: [
+                { title: '1. Замовлення кави та сніданку', lines: [
+                    ['A','Camarero','¡Buenos días! ¿Qué desea tomar?','Доброго ранку! Що бажаєте замовити?','буе́нос ді́ас ке десе́а тома́р'],
+                    ['B','Cliente','Quisiera un café con leche y un croissant.','Я б хотів каву з молоком і круасан.','кісьє́ра ун кафе́ кон ле́че і ун круаса́н'],
+                    ['A','Camarero','Perfecto. ¿Con leche normal o de avena?','Чудово. Зі звичайним молоком чи вівсяним?','перфе́кто кон ле́че норма́ль о де аве́на'],
+                    ['B','Cliente','De avena, por favor. Y sin azúcar.','З вівсяним, будь ласка. І без цукру.','де аве́на пор фаво́р і сін асу́кар'],
+                    ['A','Camarero','¿Algo más para comer o beber?','Щось іще поїсти або випити?','а́льго мас па́ра коме́р о бебе́р'],
+                    ['B','Cliente','Sí, un vaso de agua sin gas y una tostada con tomate.','Так, склянку негазованої води і тост з томатом.','сі ун ва́со де а́гуа сін гас і у́на тоста́да кон тома́те'],
+                    ['B','Cliente','¿Cuánto es todo?','Скільки все разом?','куа́нто ес то́до'],
+                    ['A','Camarero','Son siete euros con cincuenta. ¿Paga con tarjeta?','Сім євро п’ятдесят. Оплатите карткою?','сон сьє́те е́урос кон сінкуе́нта па́га кон тархе́та']
+                ].map(([speaker,name,es,uk,tr])=>({speaker,name,es,uk,tr})) }
+            ]},
+            { id: 'shop', title: 'У магазині', icon: '🛍️', dialogues: [
+                { title: '1. Пошук сорочки', lines: [
+                    ['A','Vendedor','Hola, ¿en qué puedo ayudarte?','Привіт, чим можу допомогти?','о́ла ен ке пуе́до аюда́рте'],
+                    ['B','Cliente','Estoy buscando una camisa azul para una reunión.','Я шукаю синю сорочку для зустрічі.','есто́й буска́ндо у́на камі́са асу́ль па́ра у́на реуньйо́н'],
+                    ['A','Vendedor','¿Qué talla usas normalmente?','Який розмір ти зазвичай носиш?','ке та́я у́сас нормальме́нте'],
+                    ['B','Cliente','La talla M. ¿Puedo probármela?','Розмір М. Можна приміряти?','ла та́я е́ме пуе́до проба́рмела'],
+                    ['A','Vendedor','¡Claro! El probador está allí al fondo.','Звісно! Примірочна там в кінці.','кла́ро ель пробадо́р еста́ айї́ аль фо́ндо'],
+                    ['B','Cliente','Me queda perfecta. ¿Cuánto cuesta?','Вона сидить ідеально. Скільки коштує?','ме ке́да перфе́кта куа́нто куе́ста'],
+                    ['A','Vendedor','Treinta y cinco euros, pero hoy tiene descuento.','Тридцять п’ять євро, але сьогодні на неї знижка.','тре́йнта і сі́нко е́урос пе́ро ой тьє́не дескуе́нто']
+                ].map(([speaker,name,es,uk,tr])=>({speaker,name,es,uk,tr})) }
+            ]},
+            { id: 'city', title: 'У місті', icon: '🗺️', dialogues: [
+                { title: '1. Шлях до вокзалу', lines: [
+                    ['A','Turista','Perdón, ¿dónde está la estación de tren?','Перепрошую, де знаходиться залізничний вокзал?','пердо́н до́нде еста́ ла естасьйо́н де трен'],
+                    ['B','Local','Sigue todo recto por esta avenida y gira a la derecha.','Іди весь час прямо цим проспектом і поверни праворуч.','сі́ге то́до ре́кто пор е́ста авені́да і хі́ра а ла дере́ча'],
+                    ['A','Turista','¿Está lejos de aquí o puedo ir andando?','Це далеко звідси чи можна дійти пішки?','еста́ ле́хос де акі́ о пуе́до ір анда́ндо'],
+                    ['B','Local','No, está a unos diez minutos andando.','Ні, близько десяти хвилин пішки.','но еста́ а у́нос дьє́с міну́тос анда́ндо'],
+                    ['A','Turista','¿Hay algún semáforo o cruce grande?','Там є якийсь світлофор чи велике перехрестя?','ай альгу́н сема́форо о кру́се гра́нде'],
+                    ['B','Local','Sí, cruza la plaza y verás la estación enfrente.','Так, перейди площу і побачиш вокзал навпроти.','сі кру́са ла пла́са і вера́с ла естасьйо́н енфре́нте'],
+                    ['A','Turista','¡Muchas gracias por tu ayuda! ¡Hasta luego!','Дуже дякую за допомогу! До зустрічі!','му́час гра́сіас пор ту аю́да а́ста луе́го']
+                ].map(([speaker,name,es,uk,tr])=>({speaker,name,es,uk,tr})) }
+            ]}
+        ];
+
+        const PRONOUN_ROWS = [
+            {key:'yo',label:'yo (я)'},{key:'tu',label:'tú (ти)'},{key:'el',label:'él / ella / usted'},
+            {key:'nosotros',label:'nosotros/as (ми)'},{key:'vosotros',label:'vosotros/as (ви)'},{key:'ellos',label:'ellos / ellas / ustedes'}
+        ];
+        const TENSE_LABELS = {
+            presente:{label:'Presente',sub:'Теперішній'},indefinido:{label:'Indefinido',sub:'Минулий докон.'},
+            imperfecto:{label:'Imperfecto',sub:'Минулий недокон.'},futuro:{label:'Futuro',sub:'Майбутній'}
+        };
+        const CONJUGATIONS = {
+            hablar:{uk:'говорити (-ar)',presente:['hablo','hablas','habla','hablamos','habláis','hablan'],indefinido:['hablé','hablaste','habló','hablamos','hablasteis','hablaron'],imperfecto:['hablaba','hablabas','hablaba','hablábamos','hablabais','hablaban'],futuro:['hablaré','hablarás','hablará','hablaremos','hablaréis','hablarán']},
+            comer:{uk:'їсти (-er)',presente:['como','comes','come','comemos','coméis','comen'],indefinido:['comí','comiste','comió','comimos','comisteis','comieron'],imperfecto:['comía','comías','comía','comíamos','comíais','comían'],futuro:['comeré','comerás','comerá','comeremos','comeréis','comerán']},
+            vivir:{uk:'жити (-ir)',presente:['vivo','vives','vive','vivimos','vivís','viven'],indefinido:['viví','viviste','vivió','vivimos','vivisteis','vivieron'],imperfecto:['vivía','vivías','vivía','vivíamos','vivíais','vivían'],futuro:['viviré','vivirás','vivirá','viviremos','viviréis','vivirán']},
+            ser:{uk:'бути (постійна ознака)',presente:['soy','eres','es','somos','sois','son'],indefinido:['fui','fuiste','fue','fuimos','fuisteis','fueron'],imperfecto:['era','eras','era','éramos','erais','eran'],futuro:['seré','serás','será','seremos','seréis','serán']},
+            estar:{uk:'бути / знаходитися',presente:['estoy','estás','está','estamos','estáis','están'],indefinido:['estuve','estuviste','estuvo','estuvimos','estuvisteis','estuvieron'],imperfecto:['estaba','estabas','estaba','estábamos','estabais','estaban'],futuro:['estaré','estarás','estará','estaremos','estaréis','estarán']},
+            tener:{uk:'мати',presente:['tengo','tienes','tiene','tenemos','tenéis','tienen'],indefinido:['tuve','tuviste','tuvo','tuvimos','tuvisteis','tuvieron'],imperfecto:['tenía','tenías','tenía','teníamos','teníais','tenían'],futuro:['tendré','tendrás','tendrá','tendremos','tendréis','tendrán']},
+            ir:{uk:'йти / їхати',presente:['voy','vas','va','vamos','vais','van'],indefinido:['fui','fuiste','fue','fuimos','fuisteis','fueron'],imperfecto:['iba','ibas','iba','íbamos','ibais','iban'],futuro:['iré','irás','irá','iremos','iréis','irán']},
+            hacer:{uk:'робити',presente:['hago','haces','hace','hacemos','hacéis','hacen'],indefinido:['hice','hiciste','hizo','hicimos','hicisteis','hicieron'],imperfecto:['hacía','hacías','hacía','hacíamos','hacíais','hacían'],futuro:['haré','harás','hará','haremos','haréis','harán']},
+            poder:{uk:'могти',presente:['puedo','puedes','puede','podemos','podéis','pueden'],indefinido:['pude','pudiste','pudo','pudimos','pudisteis','pudieron'],imperfecto:['podía','podías','podía','podíamos','podíais','podían'],futuro:['podré','podrás','podrá','podremos','podréis','podrán']},
+            querer:{uk:'хотіти / любити',presente:['quiero','quieres','quiere','queremos','queréis','quieren'],indefinido:['quise','quisiste','quiso','quisimos','quisisteis','quisieron'],imperfecto:['quería','querías','quería','queríamos','queríais','querían'],futuro:['querré','querrás','querrá','querremos','querréis','querrán']}
+        };
+
+        const PRONOUN_EXAMPLES = {
+            possessive:{title:'Присвійні займенники',icon:'🔑',items:[
+                ['mi','Mi casa está cerca del centro.','Мій будинок знаходиться близько до центру.','мі ка́са еста́ се́рка дель се́нтро'],
+                ['mis','Mis amigos viven en Valencia.','Мої друзі живуть у Валенсії.','міс амі́гос ві́вен ен вале́нсія'],
+                ['tu','Tu teléfono está encima de la mesa.','Твій телефон лежить на столі.','ту теле́фоно еста́ енсі́ма де ла ме́са'],
+                ['tus','Tus libros son muy interesantes.','Твої книги дуже цікаві.','тус лі́брос сон муй інтереса́нтес'],
+                ['su','Su coche es nuevo y rápido.','Його / Її / Ваш автомобіль новий і швидкий.','су ко́че ес нуе́во і ра́підо'],
+                ['sus','Sus hijos estudian en la escuela.','Його / Її / Ваші / Їхні діти навчаються в школі.','сус і́хос есту́дьян ен ла ескуе́ла'],
+                ['nuestro / nuestra','Nuestra familia es grande y unida.','Наша сім’я велика і дружна.','нуе́стра фамі́лія ес гра́нде і уні́да'],
+                ['nuestros / nuestras','Nuestros planes para el fin de semana.','Наші плани на вихідні.','нуе́строс пла́нес па́ра ель фін де сема́на'],
+                ['vuestro / vuestra','Vuestra casa tiene un jardín bonito.','Ваш будинок має гарний сад.','вуе́стра ка́са тьє́не ун харді́н боні́то'],
+                ['vuestros / vuestras','¿Dónde están vuestras maletas?','Де знаходяться ваші валізи?','до́нде еста́н вуе́страс мале́тас']
+            ].map(([pronoun,es,uk,tr])=>({pronoun,es,uk,tr}))},
+            reflexive:{title:'Зворотні займенники',icon:'🪞',items:[
+                ['me','Me levanto todos los días a las siete.','Я прокидаюся щодня о сьомій.','ме лева́нто то́дос лос ді́ас а лас сьє́те'],
+                ['me','Me llamo Sofía y soy de España.','Мене звати Софія, і я з Іспанії.','ме я́мо софі́а і сой де еспа́нья'],
+                ['te','¿Cómo te llamas y cómo te sientes?','Як тебе звати і як ти почуваєшся?','ко́мо те я́мас і ко́мо те сьє́нтес'],
+                ['te','Te acuestas muy tarde por la noche.','Ти лягаєш спати дуже пізно вночі.','те акуе́стас муй та́рде пор ла но́че'],
+                ['se','Él se ducha por la mañana.','Він приймає душ зранку.','ель се ду́ча пор ла манья́на'],
+                ['se','Ellos se despiertan temprano.','Вони прокидаються рано.','е́йос се десп’є́ртан темпра́но'],
+                ['nos','Nos vemos mañana en el café.','Побачимось завтра в кафе.','нос ве́мос манья́на ен ель кафе́'],
+                ['nos','Nos levantamos a las ocho.','Ми прокидаємося о восьмій.','нос леванта́мос а лас о́чо'],
+                ['os','¿Os gusta la comida española?','Вам подобається іспанська їжа?','ос гу́ста ла комі́да еспаньо́ла'],
+                ['os','Os llamo esta tarde.','Я зателефоную вам сьогодні ввечері.','ос я́мо е́ста та́рде']
+            ].map(([pronoun,es,uk,tr])=>({pronoun,es,uk,tr}))}
+        };
+
+        const STORAGE_KEY = 'hola_slova_progress_v1', DAILY_GOAL_TARGET = 200;
+        let state = {selectedCategory:'food',selectedMode:'quiz',soundEnabled:true,darkMode:false,totalScore:0,streak:0,dailyDate:'',dailyCount:0,mistakes:{},roundWords:[],currentIndex:0,roundScore:0,correctAnswers:0,attempts:0,isLocked:false,selectedEs:null,selectedUk:null,matchedCount:0,selectedDialogueId:'intro',selectedDialogueIndex:0,showDialogueTranslation:true,selectedVerb:'hablar',selectedTense:'presente',selectedPronounGroup:'possessive'};
+        let quizTimerId = null, isPlayingDialogue = false, dialoguePlayToken = 0;
+
+        const getTodayStr = () => new Date().toISOString().slice(0, 10);
+        function loadProgress(){try{const raw=localStorage.getItem(STORAGE_KEY);if(!raw){state.dailyDate=getTodayStr();return}const s=JSON.parse(raw);state.totalScore=s.totalScore||0;state.streak=s.streak||0;state.darkMode=Boolean(s.darkMode);state.mistakes=s.mistakes||{};const t=getTodayStr();if(s.dailyDate===t){state.dailyDate=t;state.dailyCount=s.dailyCount||0}else{state.dailyDate=t;state.dailyCount=0}if(state.darkMode){document.body.classList.add('dark');const i=document.getElementById('theme-icon');if(i)i.className='fa-solid fa-sun text-amber-400'}}catch(e){console.warn(e)}}
+        function saveProgress(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify({totalScore:state.totalScore,streak:state.streak,darkMode:state.darkMode,dailyDate:state.dailyDate,dailyCount:state.dailyCount,mistakes:state.mistakes}))}catch(e){console.warn(e)}}
+        function recordWordAttempt(w,ok){if(!w||!w.es)return;const t=getTodayStr();if(state.dailyDate!==t){state.dailyDate=t;state.dailyCount=0}if(ok){state.dailyCount++;if(state.mistakes[w.es]){state.mistakes[w.es].correctStreak=(state.mistakes[w.es].correctStreak||0)+1;if(state.mistakes[w.es].correctStreak>=2)delete state.mistakes[w.es]}}else{state.mistakes[w.es]={word:w,correctStreak:0}}saveProgress();updateDailyGoalUI()}
+        function updateDailyGoalUI(){const t=document.getElementById('daily-goal-text'),b=document.getElementById('daily-goal-bar');if(!t||!b)return;const p=Math.min(100,Math.round((state.dailyCount/DAILY_GOAL_TARGET)*100));t.innerText=`${state.dailyCount} / ${DAILY_GOAL_TARGET} слів`;b.style.width=`${p}%`}
+        function toggleTheme(){state.darkMode=!state.darkMode;document.body.classList.toggle('dark',state.darkMode);const i=document.getElementById('theme-icon');if(i)i.className=state.darkMode?'fa-solid fa-sun text-amber-400':'fa-solid fa-moon';playSound('click');saveProgress()}
+
+        let synth = null;
+        function initAudio(){if(!synth&&typeof Tone!=='undefined'){synth=new Tone.PolySynth(Tone.Synth,{oscillator:{type:'sine'},envelope:{attack:0.01,decay:0.12,sustain:0,release:0.15}}).toDestination();synth.volume.value=-16}}
+        function playSound(type){if(!state.soundEnabled)return;try{initAudio();if(!synth)return;if(Tone.context&&Tone.context.state!=='running')Tone.start().catch(()=>{});const now=Tone.now();if(type==='correct'){synth.triggerAttackRelease('E5','16n',now,0.7);synth.triggerAttackRelease('G5','16n',now+0.07,0.7)}else if(type==='wrong'){synth.triggerAttackRelease('C4','16n',now,0.5);synth.triggerAttackRelease('A3','12n',now+0.09,0.45)}else if(type==='click'){synth.triggerAttackRelease('E5','32n',now,0.25)}else if(type==='win'){synth.triggerAttackRelease('C5','16n',now,0.6);synth.triggerAttackRelease('E5','16n',now+0.09,0.6);synth.triggerAttackRelease('G5','16n',now+0.18,0.6);synth.triggerAttackRelease('C6','8n',now+0.27,0.65)}}catch(e){}}
+
+        const cleanTextForSpeech = text => String(text||'').replace(/\s*\/\s*/g,', ').replace(/\s*\([^)]*\)/g,'').replace(/[¡!]/g,'').replace(/\s{2,}/g,' ').trim();
+        let spanishVoice = null;
+        function pickSpanishVoice(){if(!('speechSynthesis' in window))return;const voices=window.speechSynthesis.getVoices()||[];if(!voices.length)return;const esES=voices.filter(v=>v.lang.toLowerCase().startsWith('es-es'));const esAny=voices.filter(v=>v.lang.toLowerCase().startsWith('es'));const pool=esES.length?esES:esAny;if(!pool.length)return;const score=v=>{const n=v.name.toLowerCase();let s=0;if(v.lang.toLowerCase()==='es-es')s+=12;if(n.includes('neural')||n.includes('natural')||n.includes('online'))s+=15;if(n.includes('wavenet')||n.includes('studio'))s+=14;if(n.includes('premium')||n.includes('enhanced'))s+=10;if(n.includes('google'))s+=8;if(n.includes('microsoft'))s+=6;if(n.includes('compact'))s-=5;return s};spanishVoice=[...pool].sort((a,b)=>score(b)-score(a))[0]}
+        if('speechSynthesis' in window){pickSpanishVoice();window.speechSynthesis.onvoiceschanged=pickSpanishVoice}
+        function speakSpanish(text){if(!state.soundEnabled||!('speechSynthesis' in window))return;const cleaned=cleanTextForSpeech(text);if(!cleaned)return;pickSpanishVoice();window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(cleaned);if(spanishVoice){u.voice=spanishVoice;u.lang=spanishVoice.lang||'es-ES'}else{u.lang='es-ES'}u.rate=cleaned.split(' ').length>=4?0.93:0.88;window.speechSynthesis.speak(u)}
+        function speakCurrentWord(){if(state.roundWords[state.currentIndex])speakSpanish(state.roundWords[state.currentIndex].es)}
+        function toggleSound(){state.soundEnabled=!state.soundEnabled;document.getElementById('sound-icon').className=state.soundEnabled?'fa-solid fa-volume-high':'fa-solid fa-volume-xmark text-red-500';if(state.soundEnabled)playSound('click')}
+
+        function renderCategories(){
+            const grid=document.getElementById('category-grid');if(!grid)return;grid.innerHTML='';
+            const ml=Object.values(state.mistakes||{}).map(m=>m.word);
+            if(ml.length>0){const isS=state.selectedCategory==='mistakes',btn=document.createElement('button');btn.onclick=()=>selectCategory('mistakes');btn.className=`p-3 rounded-2xl border-2 text-center transition flex flex-col items-center justify-center gap-1 ${isS?'border-red-500 bg-red-50 shadow-sm scale-[1.02]':'border-red-200 bg-white hover:border-red-400'}`;btn.innerHTML=`<span class="text-2xl">🎯</span><span class="font-extrabold text-sm text-red-600 leading-tight">Мої помилки</span><span class="text-[11px] font-bold text-red-400">${ml.length} слів</span>`;grid.appendChild(btn)}
+            Object.entries(WORD_DATA).forEach(([k,cat])=>{const isS=state.selectedCategory===k,btn=document.createElement('button');btn.onclick=()=>selectCategory(k);btn.className=`p-3 rounded-2xl border-2 text-center transition flex flex-col items-center justify-center gap-1 ${isS?'border-orange-500 bg-orange-50 shadow-sm scale-[1.02]':'border-slate-200 bg-white hover:border-orange-300'}`;btn.innerHTML=`<span class="text-2xl">${cat.icon}</span><span class="font-extrabold text-sm text-slate-800 leading-tight">${cat.name}</span><span class="text-[11px] font-bold text-slate-400">${cat.words.length} слів</span>`;grid.appendChild(btn)})
+        }
+        function selectCategory(k){state.selectedCategory=k;playSound('click');renderCategories()}
+        function selectMode(m){state.selectedMode=m;playSound('click');document.querySelectorAll('.mode-btn').forEach(b=>{b.classList.remove('border-orange-500','bg-orange-50');b.classList.add('border-slate-200','bg-white')});const a=document.getElementById(`mode-btn-${m}`);if(a){a.classList.remove('border-slate-200','bg-white');a.classList.add('border-orange-500','bg-orange-50')}}
+        function showScreen(id){if(id!=='dialogues')stopDialoguePlayback();if(id!=='quiz')clearQuizTimer();['menu','quiz','match','result','dialogues','conjugation','pronouns','builder','conj-quiz','search'].forEach(s=>{const el=document.getElementById(`screen-${s}`);if(el)el.classList.add('hidden')});const t=document.getElementById(`screen-${id}`);if(t)t.classList.remove('hidden');if(id==='menu')renderCategories();if(id==='search'){const inp=document.getElementById('dict-search-input');if(inp)inp.focus();runDictionarySearch()}}
+        function updateHeaderStats(){document.getElementById('header-score').innerText=state.totalScore;document.getElementById('header-streak').innerText=state.streak;saveProgress()}
+        const shuffle = arr => [...arr].sort(() => Math.random() - 0.5);
+        function getActiveWordPool(){if(state.selectedCategory==='mistakes'){const l=Object.values(state.mistakes||{}).map(m=>m.word);return l.length?l:WORD_DATA.food.words}return WORD_DATA[state.selectedCategory]?.words||WORD_DATA.food.words}
+
+        function startGame(){
+            playSound('click');const pool=getActiveWordPool(),shuffled=shuffle(pool);
+            state.roundScore=0;state.correctAnswers=0;state.attempts=0;state.isLocked=false;clearQuizTimer();
+            if(state.selectedMode==='dialogues'){showScreen('dialogues');renderDialogues()}
+            else if(state.selectedMode==='conjugation'){showScreen('conjugation');initConjugationScreen()}
+            else if(state.selectedMode==='pronouns'){showScreen('pronouns');renderPronounExamples()}
+            else if(state.selectedMode==='builder')startSentenceBuilder();
+            else if(state.selectedMode==='conj_quiz')startConjugationQuiz();
+            else if(['quiz','reverse','listen'].includes(state.selectedMode)){state.roundWords=shuffled;state.currentIndex=0;showScreen('quiz');renderQuizQuestion()}
+            else{state.roundWords=shuffled.slice(0,Math.min(8,shuffled.length));state.matchedCount=0;state.selectedEs=null;state.selectedUk=null;showScreen('match');renderMatchBoard()}
+        }
+        function clearQuizTimer(){if(quizTimerId){clearTimeout(quizTimerId);quizTimerId=null}const w=document.getElementById('quiz-delay-wrap');if(w)w.classList.add('hidden')}
+        function advanceQuizNow(){clearQuizTimer();state.currentIndex++;if(state.currentIndex<state.roundWords.length)renderQuizQuestion();else{document.getElementById('quiz-progress-bar').style.width='100%';showResults()}}
+
+        function renderQuizQuestion(){
+            clearQuizTimer();state.isLocked=false;const cur=state.roundWords[state.currentIndex],tot=state.roundWords.length,mode=state.selectedMode;
+            document.getElementById('quiz-counter').innerText=`${state.currentIndex+1}/${tot}`;
+            document.getElementById('quiz-progress-bar').style.width=`${(state.currentIndex/tot)*100}%`;
+            document.getElementById('quiz-feedback').innerHTML='';
+            const badge=document.getElementById('quiz-mode-badge'),wEl=document.getElementById('quiz-word'),trEl=document.getElementById('quiz-transcription'),sBtn=document.getElementById('quiz-speak-btn');
+            if(mode==='reverse'){badge.classList.remove('hidden');badge.innerText='UK → ES';wEl.innerText=cur.uk;trEl.innerText='Обери переклад іспанською';if(sBtn)sBtn.classList.add('hidden')}
+            else if(mode==='listen'){badge.classList.remove('hidden');badge.innerText='Аудіювання';wEl.innerText='🎧 Слухай уважно';trEl.innerText='Натисни динамік справа, щоб повторити';if(sBtn)sBtn.classList.remove('hidden');setTimeout(()=>speakSpanish(cur.es),200)}
+            else{badge.classList.add('hidden');wEl.innerText=cur.es;trEl.innerText=`[${cur.tr}]`;if(sBtn)sBtn.classList.remove('hidden');setTimeout(()=>speakSpanish(cur.es),200)}
+            const cp=getActiveWordPool(),fb=Object.values(WORD_DATA).flatMap(c=>c.words||[]),sp=cp.length>=4?cp:fb;
+            const opts=shuffle([cur,...shuffle(sp.filter(w=>w.uk!==cur.uk&&w.es!==cur.es)).slice(0,3)]),cont=document.getElementById('quiz-options');cont.innerHTML='';
+            opts.forEach(opt=>{const isR=mode==='reverse',lbl=isR?opt.es:opt.uk,clbl=isR?cur.es:cur.uk,btn=document.createElement('button');btn.className='game-btn p-4 rounded-2xl bg-white border-2 border-slate-200 hover:border-orange-400 text-slate-800 font-extrabold text-lg transition flex items-center justify-center';btn.innerText=lbl;btn.onclick=()=>checkQuizAnswer(btn,lbl===clbl,clbl,cur);cont.appendChild(btn)})
+        }
+        function checkQuizAnswer(btn,ok,correctText,cur){
+            if(state.isLocked)return;state.isLocked=true;state.attempts++;const fb=document.getElementById('quiz-feedback'),btns=document.querySelectorAll('#quiz-options button');recordWordAttempt(cur,ok);
+            if(ok){playSound('correct');btn.classList.remove('bg-white','border-slate-200');btn.classList.add('bg-emerald-500','border-emerald-600','text-white');state.streak++;const b=state.streak>=3?15:10;state.roundScore+=b;state.totalScore+=b;state.correctAnswers++;fb.innerHTML=`<span class="text-emerald-600"><i class="fa-solid fa-circle-check mr-1"></i> ¡Correcto! +${b} балів</span>`;if(state.selectedMode==='reverse'||state.selectedMode==='listen')speakSpanish(cur.es)}
+            else{playSound('wrong');btn.classList.remove('bg-white','border-slate-200');btn.classList.add('bg-red-500','border-red-600','text-white');state.streak=0;fb.innerHTML=`<span class="text-red-500"><i class="fa-solid fa-circle-xmark mr-1"></i> Правильно: <u>${correctText}</u></span>`;if(state.selectedMode==='listen'){document.getElementById('quiz-word').innerText=cur.es;document.getElementById('quiz-transcription').innerText=`[${cur.tr}]`}btns.forEach(b=>{if(b.innerText===correctText){b.classList.remove('bg-white','border-slate-200');b.classList.add('bg-emerald-100','border-emerald-500','text-emerald-800')}})}
+            updateHeaderStats();const delay=ok?1300:3500;
+            if(!ok){const w=document.getElementById('quiz-delay-wrap'),bar=document.getElementById('quiz-delay-bar');if(w&&bar){w.classList.remove('hidden');bar.classList.remove('delay-bar-active');void bar.offsetWidth;bar.style.animationDuration=`${delay}ms`;bar.classList.add('delay-bar-active')}}
+            quizTimerId=setTimeout(advanceQuizNow,delay)
+        }
+
+        let builderState={words:[],index:0,selectedTokens:[],bankTokens:[]};
+        function startSentenceBuilder(){const s=WORD_DATA.sentences.words;builderState.words=shuffle(s).slice(0,Math.min(100,s.length));builderState.index=0;showScreen('builder');renderBuilderQuestion()}
+        function renderBuilderQuestion(){
+            const item=builderState.words[builderState.index],tot=builderState.words.length;
+            document.getElementById('builder-counter').innerText=`${builderState.index+1}/${tot}`;
+            document.getElementById('builder-progress-bar').style.width=`${(builderState.index/tot)*100}%`;
+            document.getElementById('builder-prompt').innerText=item.uk;document.getElementById('builder-feedback').innerHTML='';
+            document.getElementById('builder-check-btn').classList.remove('hidden');document.getElementById('builder-next-btn').classList.add('hidden');
+            const ct=item.es.replace(/[¡!¿?.,]/g,'').trim().split(/\s+/);builderState.selectedTokens=[];builderState.bankTokens=shuffle(ct.map((text,id)=>({id,text,used:false})));renderBuilderTokens()
+        }
+        function renderBuilderTokens(){
+            const ans=document.getElementById('builder-answer'),bank=document.getElementById('builder-bank');ans.innerHTML='';bank.innerHTML='';
+            if(builderState.selectedTokens.length===0)ans.innerHTML='<span class="text-xs font-bold text-slate-400">Натискай на слова нижче...</span>';
+            else builderState.selectedTokens.forEach((tok,idx)=>{const b=document.createElement('button');b.className='px-3 py-1.5 rounded-xl bg-teal-500 text-white font-extrabold text-sm shadow-sm';b.innerText=tok.text;b.onclick=()=>{tok.used=false;builderState.selectedTokens.splice(idx,1);playSound('click');renderBuilderTokens()};ans.appendChild(b)});
+            builderState.bankTokens.forEach(tok=>{const b=document.createElement('button');b.className=`px-3.5 py-2 rounded-xl border-2 font-extrabold text-sm transition ${tok.used?'bg-slate-100 border-slate-200 text-slate-300 pointer-events-none':'bg-white border-slate-200 hover:border-teal-400 text-slate-800'}`;b.innerText=tok.text;b.onclick=()=>{tok.used=true;builderState.selectedTokens.push(tok);playSound('click');renderBuilderTokens()};bank.appendChild(b)})
+        }
+        function resetBuilderCurrent(){builderState.bankTokens.forEach(t=>t.used=false);builderState.selectedTokens=[];playSound('click');renderBuilderTokens()}
+        function checkBuilderAnswer(){
+            if(builderState.selectedTokens.length===0){document.getElementById('builder-feedback').innerHTML='<span class="text-amber-600">Спочатку обери слова для речення!</span>';playSound('wrong');return}
+            const item=builderState.words[builderState.index],ut=builderState.selectedTokens.map(t=>t.text).join(' ').toLowerCase().trim(),tt=item.es.replace(/[¡!¿?.,]/g,'').trim().toLowerCase(),fb=document.getElementById('builder-feedback');
+            state.attempts++;const ok=ut===tt;recordWordAttempt(item,ok);speakSpanish(item.es);
+            if(ok){playSound('correct');state.streak++;state.correctAnswers++;state.roundScore+=15;state.totalScore+=15;fb.innerHTML='<span class="text-emerald-600"><i class="fa-solid fa-circle-check mr-1"></i> ¡Exacto! +15 балів</span>'}
+            else{playSound('wrong');state.streak=0;fb.innerHTML=`<span class="text-red-500">Правильно: <u>${item.es}</u></span>`}
+            updateHeaderStats();document.getElementById('builder-check-btn').classList.add('hidden');document.getElementById('builder-next-btn').classList.remove('hidden')
+        }
+        function nextBuilderQuestion(){builderState.index++;if(builderState.index<builderState.words.length)renderBuilderQuestion();else showResults()}
+
+        let cqState={questions:[],index:0,locked:false};
+        function startConjugationQuiz(){
+            const verbs=Object.keys(CONJUGATIONS),qs=[];
+            for(let i=0;i<20;i++){const v=verbs[Math.floor(Math.random()*verbs.length)],pi=Math.floor(Math.random()*6),f=CONJUGATIONS[v].presente;qs.push({verb:v,meaning:CONJUGATIONS[v].uk,tenseLabel:'Presente (Теперішній)',personLabel:PRONOUN_ROWS[pi].label,correct:f[pi],allForms:f})}
+            cqState={questions:qs,index:0,locked:false};showScreen('conj-quiz');renderConjQuizQuestion()
+        }
+        function renderConjQuizQuestion(){
+            cqState.locked=false;const q=cqState.questions[cqState.index],tot=cqState.questions.length;
+            document.getElementById('cq-counter').innerText=`${cqState.index+1}/${tot}`;document.getElementById('cq-progress-bar').style.width=`${(cqState.index/tot)*100}%`;
+            document.getElementById('cq-meta').innerText=`${q.tenseLabel} • ${q.personLabel}`;document.getElementById('cq-verb').innerText=q.verb;document.getElementById('cq-meaning').innerText=q.meaning;document.getElementById('cq-feedback').innerHTML='';
+            const opts=shuffle([q.correct,...shuffle([...new Set(q.allForms.filter(f=>f!==q.correct))]).slice(0,3)]),c=document.getElementById('cq-options');c.innerHTML='';
+            opts.forEach(o=>{const b=document.createElement('button');b.className='game-btn p-4 rounded-2xl bg-white border-2 border-slate-200 hover:border-purple-400 text-slate-800 font-extrabold text-lg transition';b.innerText=o;b.onclick=()=>checkConjQuizAnswer(b,o===q.correct,q.correct);c.appendChild(b)})
+        }
+        function checkConjQuizAnswer(b,ok,ct){
+            if(cqState.locked)return;cqState.locked=true;state.attempts++;const fb=document.getElementById('cq-feedback');speakSpanish(ct);
+            if(ok){playSound('correct');b.classList.remove('bg-white','border-slate-200');b.classList.add('bg-emerald-500','border-emerald-600','text-white');state.streak++;state.correctAnswers++;state.roundScore+=10;state.totalScore+=10;fb.innerHTML='<span class="text-emerald-600">¡Correcto! +10 балів</span>'}
+            else{playSound('wrong');b.classList.remove('bg-white','border-slate-200');b.classList.add('bg-red-500','border-red-600','text-white');state.streak=0;fb.innerHTML=`<span class="text-red-500">Правильно: <u>${ct}</u></span>`}
+            updateHeaderStats();setTimeout(()=>{cqState.index++;if(cqState.index<cqState.questions.length)renderConjQuizQuestion();else showResults()},ok?1300:3000)
+        }
+
+        function runDictionarySearch(){
+            const inp=document.getElementById('dict-search-input'),list=document.getElementById('dict-search-results');if(!inp||!list)return;const q=inp.value.trim().toLowerCase();list.innerHTML='';
+            const all=[];Object.values(WORD_DATA).forEach(c=>c.words.forEach(w=>all.push({...w,catName:c.name})));
+            const f=q?all.filter(w=>w.es.toLowerCase().includes(q)||w.uk.toLowerCase().includes(q)):all.slice(0,30);
+            if(!f.length){list.innerHTML='<div class="text-center text-slate-400 font-bold py-8">Нічого не знайдено 🤷</div>';return}
+            f.slice(0,40).forEach(w=>{const r=document.createElement('div');r.className='p-3.5 rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-3';r.innerHTML=`<div class="min-w-0"><div class="font-black text-slate-800 text-sm sm:text-base truncate">${w.emoji||''} ${w.es}</div><div class="text-xs font-bold text-slate-500">${w.uk} • <span class="text-orange-500">${w.catName}</span></div></div>`;const sb=document.createElement('button');sb.className='w-9 h-9 rounded-xl bg-white hover:bg-orange-100 border border-slate-200 text-orange-500 flex items-center justify-center shrink-0';sb.title='Послухати слово';sb.innerHTML='<i class="fa-solid fa-volume-high text-xs"></i>';sb.addEventListener('click',()=>speakSpanish(w.es));r.appendChild(sb);list.appendChild(r)})
+        }
+
+        function renderMatchBoard(){
+            const cE=document.getElementById('match-col-es'),cU=document.getElementById('match-col-uk');cE.innerHTML='';cU.innerHTML='';document.getElementById('match-pairs-left').innerText=`0/${state.roundWords.length}`;
+            shuffle(state.roundWords).forEach(it=>{const b=document.createElement('button');b.dataset.es=it.es;b.className='card-item w-full p-3.5 rounded-2xl bg-white border-2 border-slate-200 shadow-sm text-left flex items-center justify-between gap-2 font-extrabold text-slate-800 text-sm sm:text-base';b.innerHTML=`<span class="truncate">${it.emoji} ${it.es}</span><i class="fa-solid fa-volume-low text-orange-400 text-xs shrink-0"></i>`;b.onclick=()=>{speakSpanish(it.es);handleMatchSelect('es',it.es,b)};cE.appendChild(b)});
+            shuffle(state.roundWords).forEach(it=>{const b=document.createElement('button');b.dataset.es=it.es;b.className='card-item w-full p-3.5 rounded-2xl bg-white border-2 border-slate-200 shadow-sm text-center font-extrabold text-slate-800 text-sm sm:text-base';b.innerText=it.uk;b.onclick=()=>handleMatchSelect('uk',it.es,b);cU.appendChild(b)})
+        }
+        function handleMatchSelect(type,esKey,btn){
+            if(btn.classList.contains('matched')||state.isLocked)return;
+            if(type==='es'){if(state.selectedEs)state.selectedEs.btn.classList.remove('selected');state.selectedEs={key:esKey,btn};btn.classList.add('selected')}
+            else{if(state.selectedUk)state.selectedUk.btn.classList.remove('selected');state.selectedUk={key:esKey,btn};btn.classList.add('selected');playSound('click')}
+            if(state.selectedEs&&state.selectedUk){
+                state.attempts++;const ok=state.selectedEs.key===state.selectedUk.key;recordWordAttempt(state.roundWords.find(w=>w.es===state.selectedEs.key),ok);
+                if(ok){playSound('correct');state.selectedEs.btn.classList.remove('selected');state.selectedUk.btn.classList.remove('selected');state.selectedEs.btn.classList.add('matched');state.selectedUk.btn.classList.add('matched');state.matchedCount++;state.correctAnswers++;state.streak++;state.roundScore+=10;state.totalScore+=10;document.getElementById('match-pairs-left').innerText=`${state.matchedCount}/${state.roundWords.length}`;updateHeaderStats();state.selectedEs=null;state.selectedUk=null;if(state.matchedCount===state.roundWords.length)setTimeout(showResults,500)}
+                else{playSound('wrong');state.isLocked=true;state.streak=0;updateHeaderStats();const eB=state.selectedEs.btn,uB=state.selectedUk.btn;eB.classList.add('wrong');uB.classList.add('wrong');setTimeout(()=>{eB.classList.remove('selected','wrong');uB.classList.remove('selected','wrong');state.selectedEs=null;state.selectedUk=null;state.isLocked=false},450)}
+            }
+        }
+
+        function stopDialoguePlayback(){isPlayingDialogue=false;dialoguePlayToken++;if('speechSynthesis' in window)window.speechSynthesis.cancel();const b=document.getElementById('play-all-dialogue-btn');if(b)b.innerHTML='<i class="fa-solid fa-play"></i> <span>Слухати все</span>'}
+        function playEntireDialogue(){
+            if(isPlayingDialogue){stopDialoguePlayback();return}if(!state.soundEnabled||!('speechSynthesis' in window))return;
+            const cat=DIALOGUE_CATEGORIES.find(d=>d.id===state.selectedDialogueId)||DIALOGUE_CATEGORIES[0],cur=cat.dialogues[state.selectedDialogueIndex]||cat.dialogues[0];if(!cur||!cur.lines.length)return;
+            isPlayingDialogue=true;const tok=++dialoguePlayToken,b=document.getElementById('play-all-dialogue-btn');if(b)b.innerHTML='<i class="fa-solid fa-stop"></i> <span>Зупинити</span>';
+            let idx=0;const next=()=>{if(!isPlayingDialogue||tok!==dialoguePlayToken)return;if(idx>=cur.lines.length){stopDialoguePlayback();return}const ln=cur.lines[idx++];pickSpanishVoice();const u=new SpeechSynthesisUtterance(cleanTextForSpeech(ln.es));if(spanishVoice){u.voice=spanishVoice;u.lang=spanishVoice.lang||'es-ES'}else u.lang='es-ES';u.rate=0.92;u.onend=()=>{if(isPlayingDialogue&&tok===dialoguePlayToken)setTimeout(next,350)};u.onerror=()=>stopDialoguePlayback();window.speechSynthesis.speak(u)};next()
+        }
+        function renderDialogues(){
+            const tabs=document.getElementById('dialogue-tabs'),sel=document.getElementById('dialogue-item-select'),msgs=document.getElementById('dialogue-messages');tabs.innerHTML='';msgs.innerHTML='';
+            DIALOGUE_CATEGORIES.forEach(cat=>{const a=cat.id===state.selectedDialogueId,b=document.createElement('button');b.onclick=()=>{stopDialoguePlayback();state.selectedDialogueId=cat.id;state.selectedDialogueIndex=0;playSound('click');renderDialogues()};b.className=`px-4 py-2 rounded-2xl border-2 font-extrabold text-sm whitespace-nowrap shrink-0 flex items-center gap-1.5 transition ${a?'border-emerald-500 bg-emerald-50 text-emerald-700':'border-slate-200 bg-white text-slate-600 hover:border-emerald-300'}`;b.innerHTML=`<span>${cat.icon}</span><span>${cat.title}</span>`;tabs.appendChild(b)});
+            const ac=DIALOGUE_CATEGORIES.find(d=>d.id===state.selectedDialogueId)||DIALOGUE_CATEGORIES[0];sel.innerHTML='';
+            ac.dialogues.forEach((d,i)=>{const o=document.createElement('option');o.value=i;o.innerText=d.title;if(i===state.selectedDialogueIndex)o.selected=true;sel.appendChild(o)});
+            (ac.dialogues[state.selectedDialogueIndex]||ac.dialogues[0]).lines.forEach(ln=>{
+                const isA=ln.speaker==='A',row=document.createElement('div');row.className=`flex ${isA?'justify-start':'justify-end'}`;
+                const bub=document.createElement('div');bub.className=`max-w-[88%] sm:max-w-[80%] p-4 rounded-3xl border-2 shadow-sm ${isA?'bg-slate-50 border-slate-200 rounded-tl-md':'bg-orange-50 border-orange-200 rounded-tr-md'}`;
+                const h=document.createElement('div');h.className='flex items-center justify-between gap-3 mb-1';
+                const n=document.createElement('span');n.className=`text-xs font-black uppercase tracking-wider ${isA?'text-slate-500':'text-orange-600'}`;n.innerText=ln.name;
+                const sb=document.createElement('button');sb.className='w-7 h-7 rounded-full bg-white hover:bg-orange-100 border border-slate-200 text-orange-500 flex items-center justify-center shrink-0 transition active:scale-90';sb.title='Послухати фразу';sb.innerHTML='<i class="fa-solid fa-volume-high text-xs"></i>';sb.addEventListener('click',()=>speakSpanish(ln.es));
+                h.appendChild(n);h.appendChild(sb);bub.appendChild(h);
+                const esD=document.createElement('div');esD.className='font-black text-slate-800 text-base sm:text-lg leading-snug';esD.innerText=ln.es;bub.appendChild(esD);
+                const trD=document.createElement('div');trD.className='text-xs font-bold text-orange-600/80 mt-0.5';trD.innerText=`[${ln.tr}]`;bub.appendChild(trD);
+                if(state.showDialogueTranslation){const ukD=document.createElement('div');ukD.className='mt-2 pt-2 border-t border-slate-200/70 text-sm font-bold text-emerald-700';ukD.innerText=ln.uk;bub.appendChild(ukD)}
+                row.appendChild(bub);msgs.appendChild(row)
+            })
+        }
+        function selectDialogueIndex(v){stopDialoguePlayback();state.selectedDialogueIndex=parseInt(v,10)||0;playSound('click');renderDialogues()}
+        function toggleDialogueTranslation(){state.showDialogueTranslation=!state.showDialogueTranslation;const b=document.getElementById('toggle-tr-btn');b.innerHTML=state.showDialogueTranslation?'<i class="fa-solid fa-eye"></i> <span>Переклад: Увімк</span>':'<i class="fa-solid fa-eye-slash"></i> <span>Переклад: Вимк</span>';b.className=state.showDialogueTranslation?'px-3.5 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 font-extrabold text-xs flex items-center gap-1.5 transition':'px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 border border-slate-200 font-extrabold text-xs flex items-center gap-1.5 transition';playSound('click');renderDialogues()}
+
+        function initConjugationScreen(){const s=document.getElementById('conj-verb-select');if(s.options.length===0)Object.keys(CONJUGATIONS).forEach(v=>{const o=document.createElement('option');o.value=v;o.innerText=`${v} — ${CONJUGATIONS[v].uk}`;s.appendChild(o)});s.value=state.selectedVerb;renderConjugation()}
+        function renderConjugation(){
+            state.selectedVerb=document.getElementById('conj-verb-select').value||'hablar';const tabs=document.getElementById('conj-tense-tabs');tabs.innerHTML='';
+            Object.entries(TENSE_LABELS).forEach(([k,info])=>{const a=k===state.selectedTense,b=document.createElement('button');b.onclick=()=>{state.selectedTense=k;playSound('click');renderConjugation()};b.className=`px-3.5 py-2 rounded-2xl border-2 font-extrabold text-left shrink-0 transition ${a?'border-purple-500 bg-purple-50 text-purple-700':'border-slate-200 bg-white text-slate-600 hover:border-purple-300'}`;b.innerHTML=`<div class="text-xs sm:text-sm font-black leading-tight">${info.label}</div><div class="text-[10px] font-bold opacity-75">${info.sub}</div>`;tabs.appendChild(b)});
+            const tbl=document.getElementById('conj-table');tbl.innerHTML='';const f=CONJUGATIONS[state.selectedVerb][state.selectedTense];
+            PRONOUN_ROWS.forEach((p,i)=>{const c=document.createElement('div');c.className='p-3.5 rounded-2xl bg-purple-50/60 border border-purple-100 flex items-center justify-between gap-2';c.innerHTML=`<div><div class="text-xs font-bold text-slate-500">${p.label}</div><div class="text-lg font-black text-purple-900">${f[i]}</div></div>`;const sb=document.createElement('button');sb.className='w-9 h-9 rounded-full bg-white hover:bg-purple-100 border border-purple-200 text-purple-600 flex items-center justify-center shrink-0 transition active:scale-90';sb.title='Послухати форму';sb.innerHTML='<i class="fa-solid fa-volume-high text-xs"></i>';sb.addEventListener('click',()=>speakSpanish(f[i]));c.appendChild(sb);tbl.appendChild(c)})
+        }
+        function speakSelectedVerb(){speakSpanish(state.selectedVerb)}
+
+        function renderPronounExamples(){
+            const tabs=document.getElementById('pronouns-tabs'),list=document.getElementById('pronouns-examples-list');tabs.innerHTML='';list.innerHTML='';
+            Object.entries(PRONOUN_EXAMPLES).forEach(([k,g])=>{const a=k===state.selectedPronounGroup,b=document.createElement('button');b.onclick=()=>{state.selectedPronounGroup=k;playSound('click');renderPronounExamples()};b.className=`px-4 py-2 rounded-2xl border-2 font-extrabold text-sm whitespace-nowrap shrink-0 flex items-center gap-1.5 transition ${a?'border-pink-500 bg-pink-50 text-pink-700':'border-slate-200 bg-white text-slate-600 hover:border-pink-300'}`;b.innerHTML=`<span>${g.icon}</span><span>${g.title}</span>`;tabs.appendChild(b)});
+            (PRONOUN_EXAMPLES[state.selectedPronounGroup]||PRONOUN_EXAMPLES.possessive).items.forEach(it=>{const c=document.createElement('div');c.className='p-4 rounded-2xl bg-pink-50/50 border border-pink-100 flex items-start justify-between gap-3';c.innerHTML=`<div><span class="inline-block px-2.5 py-0.5 rounded-lg bg-pink-200/70 text-pink-800 font-black text-xs mb-1.5">${it.pronoun}</span><div class="text-base sm:text-lg font-black text-slate-800 leading-snug">${it.es}</div><div class="text-xs font-bold text-pink-600/80 mt-0.5">[${it.tr}]</div><div class="text-sm font-bold text-slate-600 mt-1.5">${it.uk}</div></div>`;const sb=document.createElement('button');sb.className='w-9 h-9 rounded-full bg-white hover:bg-pink-100 border border-pink-200 text-pink-600 flex items-center justify-center shrink-0 transition active:scale-90';sb.title='Послухати речення';sb.innerHTML='<i class="fa-solid fa-volume-high text-xs"></i>';sb.addEventListener('click',()=>speakSpanish(it.es));c.appendChild(sb);list.appendChild(c)})
+        }
+
+        function showResults(){
+            playSound('win');showScreen('result');const acc=state.attempts>0?Math.round((state.correctAnswers/state.attempts)*100):100;
+            document.getElementById('result-score').innerText=`+${state.roundScore}`;document.getElementById('result-accuracy').innerText=`${acc}%`;
+            const e=document.getElementById('result-emoji'),t=document.getElementById('result-title'),s=document.getElementById('result-subtitle');
+            if(acc===100){e.innerText='🏆';t.innerText='¡Perfecto! Ідеально!';s.innerText='Жодної помилки! Ти справжній талант!'}
+            else if(acc>=70){e.innerText='🎉';t.innerText='¡Muy bien! Чудово!';s.innerText='Відмінний результат! Так тримати!'}
+            else{e.innerText='💪';t.innerText='¡Buen intento! Гарна спроба!';s.innerText='Ще трохи практики — і все вийде ідеально!'}
+        }
+
+        loadProgress();updateHeaderStats();updateDailyGoalUI();renderCategories();
+    </script>
+</body>
+</html>
